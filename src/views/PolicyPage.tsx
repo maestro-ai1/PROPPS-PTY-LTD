@@ -36,16 +36,16 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-extrabold text-[#1A1414]">
           SHIPPING &amp; DISPATCH POLICY
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F]">
+        <p className="text-xs sm:text-sm text-[#675E57]">
           Official delivery guidelines, carrier tracking, security protocols, and dispatch cutoffs for {SITE.name}.
         </p>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono-code text-xs">
         <div className="p-4 rounded-xl bg-[#F9F7F2] border border-[#EAE3DC] space-y-1">
-          <span className="text-[#6F665F] text-[11px] block">STANDARD EXPRESS</span>
+          <span className="text-[#675E57] text-[11px] block">STANDARD EXPRESS</span>
           <span className="text-[#D4AF37] text-lg font-bold block">$20.00 AUD</span>
-          <span className="text-[11px] text-[#6F665F]">Australia Post Express Courier</span>
+          <span className="text-[11px] text-[#675E57]">Australia Post Express Courier</span>
         </div>
         <div className="p-4 rounded-xl bg-[#F9F7F2] border border-[#00b67a]/40 space-y-1">
           <span className="text-[#00b67a] text-[11px] block">FREE SHIPPING THRESHOLD</span>
@@ -53,13 +53,13 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <span className="text-[11px] text-[#00b67a]">Automatically applied at cart</span>
         </div>
         <div className="p-4 rounded-xl bg-[#F9F7F2] border border-[#EAE3DC] space-y-1">
-          <span className="text-[#6F665F] text-[11px] block">DAILY DISPATCH CUTOFF</span>
+          <span className="text-[#675E57] text-[11px] block">DAILY DISPATCH CUTOFF</span>
           <span className="text-[#D4AF37] text-lg font-bold block">2:00 PM AEST</span>
-          <span className="text-[11px] text-[#6F665F]">Monday through Friday</span>
+          <span className="text-[11px] text-[#675E57]">Monday through Friday</span>
         </div>
       </div>
 
-      <div className="max-w-none text-[#6F665F] text-xs sm:text-sm leading-relaxed space-y-6">
+      <div className="max-w-none text-[#675E57] text-xs sm:text-sm leading-relaxed space-y-6">
         <section className="space-y-3">
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
             1. Domestic Dispatch &amp; Transit Times
@@ -67,7 +67,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <p>
             All production prop orders are securely packed and dispatched from our Melbourne fulfillment depot located in Eltham, VIC 3093. Orders confirmed and paid prior to <strong>2:00 PM AEST</strong> on business days are dispatched on the same day. Orders placed on weekends or Australian national public holidays are dispatched on the next business morning.
           </p>
-          <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#675E57]">
             <li><strong>Melbourne Metropolitan &amp; Geelong:</strong> 1 business day (Next Day Express).</li>
             <li><strong>Sydney, Canberra, Brisbane, Adelaide Metros:</strong> 1 to 2 business days.</li>
             <li><strong>Perth, Hobart, Darwin &amp; Regional Centers:</strong> 2 to 3 business days.</li>
@@ -109,7 +109,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-extrabold text-[#1A1414]">
           REFUND &amp; REPLACEMENT POLICY
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F]">
+        <p className="text-xs sm:text-sm text-[#675E57]">
           Approved refunds reach you within 3 to 8 business days. Last updated 26 October 2026.
         </p>
       </div>
@@ -124,7 +124,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
         </div>
       </div>
 
-      <div className="max-w-none text-[#6F665F] text-xs sm:text-sm leading-relaxed space-y-6">
+      <div className="max-w-none text-[#675E57] text-xs sm:text-sm leading-relaxed space-y-6">
         <section className="space-y-3">
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
             1. Refund Timeline: 3 to 8 Business Days
@@ -132,7 +132,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <p>
             Refunds are paid back to the method you used to pay, in Australian dollars. After we approve a refund (or confirm that a cancelled order was not yet dispatched), allow <strong>3 to 8 business days</strong> for the funds to reach you. The exact time inside that window depends on your bank or, for cryptocurrency, the network and your wallet. Business days are Monday to Friday, excluding Australian national public holidays.
           </p>
-          <ol className="list-decimal pl-5 space-y-1 text-xs text-[#6F665F]">
+          <ol className="list-decimal pl-5 space-y-1 text-xs text-[#675E57]">
             <li><strong>Day 0:</strong> you email us your order reference and, for damage, photos.</li>
             <li><strong>Within 1 business day:</strong> we confirm the claim and tell you whether it is a refund or a replacement.</li>
             <li><strong>Within 3 to 8 business days of approval:</strong> the refund lands in your account or wallet.</li>
@@ -146,7 +146,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <p>
             Our prop notes ship in rigid protective packaging, but parcels can still be damaged by the carrier. If your stacks arrive crushed, water-damaged or torn, tell us within 48 hours of delivery:
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-xs text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1 text-xs text-[#675E57]">
             <li>Take clear photographs of the outer satchel and the damaged stacks.</li>
             <li>Email us at <span dangerouslySetInnerHTML={{ __html: CONTACT.email }} /> with your order reference number.</li>
             <li>We will send a replacement by Express Post at no cost to you, or refund the affected items in full, within the 3 to 8 business day window above.</li>
@@ -219,18 +219,18 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-extrabold text-[#1A1414]">
           PRIVACY POLICY
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F]">
+        <p className="text-xs sm:text-sm text-[#675E57]">
           How PROPPS PTY LTD safeguards your customer data, delivery addresses, and payment privacy.
         </p>
       </div>
 
-      <div className="max-w-none text-[#6F665F] text-xs sm:text-sm leading-relaxed space-y-6">
+      <div className="max-w-none text-[#675E57] text-xs sm:text-sm leading-relaxed space-y-6">
         <section className="space-y-3">
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">1. Information We Collect</h2>
           <p>
             We collect only the minimum necessary information required to fulfill your order and provide delivery tracking updates:
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-xs text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1 text-xs text-[#675E57]">
             <li><strong>Contact Details:</strong> Name, production company name (if applicable), email address, and phone number.</li>
             <li><strong>Delivery Information:</strong> Physical shipping address and delivery instructions for Australia Post.</li>
             <li><strong>Order Inquiries:</strong> Messages, custom requirement notes, and invoice details.</li>
@@ -253,7 +253,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <p>
             We adhere strictly to the Australian Privacy Principles (APPs). We never sell, rent, or trade your contact or order information to marketers or advertising brokers. Data is transmitted exclusively to:
           </p>
-          <ul className="list-disc pl-5 space-y-1 text-xs text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1 text-xs text-[#675E57]">
             <li><strong>Australia Post:</strong> Name and address data for automated shipping label generation.</li>
             <li><strong>Legal &amp; Regulatory Authorities:</strong> Only when legally compelled by an enforceable Commonwealth court order or warrant.</li>
           </ul>
@@ -272,7 +272,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-extrabold text-[#1A1414]">
           TERMS &amp; CONDITIONS OF SALE
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F]">
+        <p className="text-xs sm:text-sm text-[#675E57]">
           Legally binding agreement governing the acquisition and intended usage of theatrical reproduction props.
         </p>
       </div>
@@ -282,12 +282,12 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
           <AlertTriangle className="w-4 h-4 text-[#D4AF37]" />
           <span>MANDATORY INTENDED USE ACKNOWLEDGMENT</span>
         </div>
-        <p className="text-[#6F665F] leading-relaxed">
+        <p className="text-[#675E57] leading-relaxed">
           By purchasing from {SITE.name} (PROPPS PTY LTD), you warrant and declare that all reproduction currency items are acquired exclusively for legitimate artistic, theatrical, cinematic, educational, or training purposes. Passing, tendering, or attempting to use replica currency as genuine legal tender is a serious criminal offence under Commonwealth law.
         </p>
       </div>
 
-      <div className="max-w-none text-[#6F665F] text-xs sm:text-sm leading-relaxed space-y-6">
+      <div className="max-w-none text-[#675E57] text-xs sm:text-sm leading-relaxed space-y-6">
         <section className="space-y-3">
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">1. Entity Identification</h2>
           <p>
@@ -300,7 +300,7 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
             2. Reserve Bank of Australia Compliance Standards
           </h2>
           <p>All products listed on this website are designed strictly to satisfy Reserve Bank of Australia (RBA) guidelines for reproduction notes:</p>
-          <ul className="list-disc pl-5 space-y-1 text-xs text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1 text-xs text-[#675E57]">
             <li>All notes feature prominent, non-removable "SPECIMEN" or "PROP MONEY" design identifiers.</li>
             <li>No notes contain genuine polymer substrate, optical variable ink (OVI), or holographic diffraction patches.</li>
             <li>Notes are manufactured on matte archival paper stock that does not pass tactile or ultraviolet bank verification checks.</li>
@@ -349,32 +349,32 @@ export const PolicyContent: React.FC<PolicyContentProps> = ({ policyType }) => {
 
       {/* Quick Navigation to other policies */}
       <div className="p-4 rounded-xl bg-[#F9F7F2] border border-[#EAE3DC] flex flex-wrap items-center justify-between gap-3 text-xs font-mono-code">
-        <span className="text-[#6F665F]">Quick Policy Links:</span>
+        <span className="text-[#675E57]">Quick Policy Links:</span>
         <div className="flex flex-wrap gap-3">
           <Link
             href={POLICY_PATHS.shipping}
-            className={policyType === 'shipping' ? 'text-[#D4AF37] font-bold underline' : 'text-[#6F665F] hover:text-[#1A1414]'}
+            className={policyType === 'shipping' ? 'text-[#D4AF37] font-bold underline' : 'text-[#675E57] hover:text-[#1A1414]'}
           >
             Shipping Policy
           </Link>
           <span className="text-[#EAE3DC]">·</span>
           <Link
             href={POLICY_PATHS.refund}
-            className={policyType === 'refund' ? 'text-[#D4AF37] font-bold underline' : 'text-[#6F665F] hover:text-[#1A1414]'}
+            className={policyType === 'refund' ? 'text-[#D4AF37] font-bold underline' : 'text-[#675E57] hover:text-[#1A1414]'}
           >
             Refund Policy
           </Link>
           <span className="text-[#EAE3DC]">·</span>
           <Link
             href={POLICY_PATHS.privacy}
-            className={policyType === 'privacy' ? 'text-[#D4AF37] font-bold underline' : 'text-[#6F665F] hover:text-[#1A1414]'}
+            className={policyType === 'privacy' ? 'text-[#D4AF37] font-bold underline' : 'text-[#675E57] hover:text-[#1A1414]'}
           >
             Privacy Policy
           </Link>
           <span className="text-[#EAE3DC]">·</span>
           <Link
             href={POLICY_PATHS.terms}
-            className={policyType === 'terms' ? 'text-[#D4AF37] font-bold underline' : 'text-[#6F665F] hover:text-[#1A1414]'}
+            className={policyType === 'terms' ? 'text-[#D4AF37] font-bold underline' : 'text-[#675E57] hover:text-[#1A1414]'}
           >
             Terms &amp; Conditions
           </Link>

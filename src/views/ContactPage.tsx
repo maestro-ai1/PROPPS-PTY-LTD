@@ -43,7 +43,7 @@ export const ContactContent: React.FC = () => {
       <h1 className="font-serif-luxury text-2xl sm:text-3xl font-bold text-[#1A1414] text-center">
         PROP SHOP MELBOURNE: CONTACT {SITE.name}
       </h1>
-      <p className="text-sm text-[#6F665F] leading-relaxed text-center">
+      <p className="text-sm text-[#675E57] leading-relaxed text-center">
         Prop shop Melbourne: looking to buy prop money near you? PROPPS is based in Eltham, Melbourne and
         dispatches Australia wide by Australia Post Express. Call or WhatsApp {PHONE_NUMBER}, or send a message below with
         your scene, quantity and deadline.
@@ -59,7 +59,7 @@ export const ContactContent: React.FC = () => {
         >
           <MessageCircle className="w-5 h-5 text-[#00b67a] shrink-0" />
           <div>
-            <span className="text-[10px] font-mono-code uppercase text-[#6F665F] block">WhatsApp</span>
+            <span className="text-[10px] font-mono-code uppercase text-[#675E57] block">WhatsApp</span>
             <span className="text-sm font-mono-code text-[#1A1414] font-semibold">{WHATSAPP_NUMBER}</span>
           </div>
         </a>
@@ -70,7 +70,7 @@ export const ContactContent: React.FC = () => {
         >
           <Phone className="w-5 h-5 text-[#D4AF37] shrink-0" />
           <div>
-            <span className="text-[10px] font-mono-code uppercase text-[#6F665F] block">Direct Call</span>
+            <span className="text-[10px] font-mono-code uppercase text-[#675E57] block">Direct Call</span>
             <span className="text-sm font-mono-code text-[#1A1414] font-semibold">{PHONE_NUMBER}</span>
           </div>
         </a>
@@ -78,7 +78,7 @@ export const ContactContent: React.FC = () => {
         <div className="flex items-center gap-3 p-3.5 rounded-xl bg-white border border-[#EAE3DC] shadow-sm">
           <Mail className="w-5 h-5 text-[#D4AF37] shrink-0" />
           <div>
-            <span className="text-[10px] font-mono-code uppercase text-[#6F665F] block">Email</span>
+            <span className="text-[10px] font-mono-code uppercase text-[#675E57] block">Email</span>
             <span
               className="text-sm font-mono-code text-[#1A1414] font-semibold"
               dangerouslySetInnerHTML={{ __html: CONTACT.email }}

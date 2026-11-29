@@ -74,7 +74,7 @@ export const WholesaleContent: React.FC = () => {
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
             5 to 10 Bundles / Items
           </h2>
-          <p className="text-xs text-[#6F665F] leading-relaxed">
+          <p className="text-xs text-[#675E57] leading-relaxed">
             Ideal for indie short films, music videos, theatrical stage productions, and escape room installations.
           </p>
           <ul className="text-xs space-y-2 text-[#4F4640] pt-2 border-t border-[#F7F4F0]">
@@ -108,7 +108,7 @@ export const WholesaleContent: React.FC = () => {
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
             11 to 25 Bundles / Items
           </h2>
-          <p className="text-xs text-[#6F665F] leading-relaxed">
+          <p className="text-xs text-[#675E57] leading-relaxed">
             Formulated for episodic television dramas, feature film robbery sequences, and multi-location commercial shoots.
           </p>
           <ul className="text-xs space-y-2 text-[#4F4640] pt-2 border-t border-[#F7F4F0]">
@@ -139,7 +139,7 @@ export const WholesaleContent: React.FC = () => {
           <h2 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
             26+ Bundles / Full Vault Bricks
           </h2>
-          <p className="text-xs text-[#6F665F] leading-relaxed">
+          <p className="text-xs text-[#675E57] leading-relaxed">
             Full vault sets, armored truck props, locking flight cases, and long-term studio rental arrangements.
           </p>
           <ul className="text-xs space-y-2 text-[#4F4640] pt-2 border-t border-[#F7F4F0]">
@@ -167,7 +167,7 @@ export const WholesaleContent: React.FC = () => {
             <h2 className="font-serif-luxury text-2xl font-bold text-[#1A1414]">
               REQUEST A PRODUCTION ESTIMATE
             </h2>
-            <p className="text-xs text-[#6F665F] leading-relaxed">
+            <p className="text-xs text-[#675E57] leading-relaxed">
               Our Melbourne fulfillment desk coordinates directly with line producers, prop masters, and art directors across Australia.
             </p>
           </div>
@@ -177,7 +177,7 @@ export const WholesaleContent: React.FC = () => {
               <Truck className="w-5 h-5 text-[#D4AF37]" />
               <div className="text-xs">
                 <span className="font-bold text-[#1A1414] block">Priority Australia Post Express</span>
-                <span className="text-[#6F665F]">Dispatched from Eltham VIC 3093 with mandatory signature.</span>
+                <span className="text-[#675E57]">Dispatched from Eltham VIC 3093 with mandatory signature.</span>
               </div>
             </div>
 
@@ -185,7 +185,7 @@ export const WholesaleContent: React.FC = () => {
               <ShieldCheck className="w-5 h-5 text-[#D4AF37]" />
               <div className="text-xs">
                 <span className="font-bold text-[#1A1414] block">Crimes Currency Act S22 Certification</span>
-                <span className="text-[#6F665F]">Includes formal compliance certificate for production legal teams.</span>
+                <span className="text-[#675E57]">Includes formal compliance certificate for production legal teams.</span>
               </div>
             </div>
           </div>
@@ -198,7 +198,7 @@ export const WholesaleContent: React.FC = () => {
                 Urgent Shoot Date?
               </span>
             </div>
-            <p className="text-xs text-[#6F665F]">
+            <p className="text-xs text-[#675E57]">
               If you require prop currency within 24 to 48 hours for an active call sheet, message our production hotline directly on WhatsApp.
             </p>
             <button
@@ -256,7 +256,7 @@ export const WholesaleContent: React.FC = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Contact Name *
                   </label>
                   <input
@@ -270,7 +270,7 @@ export const WholesaleContent: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Production Company / Studio
                   </label>
                   <input
@@ -285,7 +285,7 @@ export const WholesaleContent: React.FC = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Work Email *
                   </label>
                   <input
@@ -299,7 +299,7 @@ export const WholesaleContent: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Mobile Phone *
                   </label>
                   <input
@@ -315,7 +315,7 @@ export const WholesaleContent: React.FC = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Project Type
                   </label>
                   <select
@@ -333,7 +333,7 @@ export const WholesaleContent: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                  <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                     Estimated Quantity
                   </label>
                   <select
@@ -350,7 +350,7 @@ export const WholesaleContent: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-[11px] font-mono-code uppercase text-[#6F665F] mb-1">
+                <label className="block text-[11px] font-mono-code uppercase text-[#675E57] mb-1">
                   Production Notes &amp; Shoot Dates
                 </label>
                 <textarea
@@ -386,12 +386,12 @@ export const WholesaleContent: React.FC = () => {
         <h2 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
           Wholesale prop money and bulk prop money for production companies
         </h2>
-        <p className="text-sm text-[#6F665F] leading-relaxed">
+        <p className="text-sm text-[#675E57] leading-relaxed">
           PROPPS is an Australian prop money supplier and manufacturer working directly with line producers, prop masters
           and art directors. Wholesale prop money suits series work, multi-day shoots and studio accounts: order the whole
           block once and every stack matches from episode to episode.
         </p>
-        <p className="text-sm text-[#6F665F] leading-relaxed">
+        <p className="text-sm text-[#675E57] leading-relaxed">
           Bulk prop money and prop banknotes are quoted on quantity, with tiers of 10% to 30% off larger runs. If you are
           looking for a film prop supplier in Australia for the cash scenes, tell us your shot list through the form or on
           WhatsApp and we will size the order.

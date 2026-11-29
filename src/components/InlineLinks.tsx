@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 
-const LINK_CLASS = 'text-[#D4AF37] underline hover:text-[#C5A059] transition-colors';
+const LINK_CLASS = 'text-[#8A6A12] underline hover:text-[#6F5410] transition-colors';
 
 export const InlineLinks: React.FC<{ text: string }> = ({ text }) => {
   const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);

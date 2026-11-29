@@ -105,6 +105,8 @@ export const HomeContent: React.FC = () => {
               alt={idx === 0 ? 'Australian prop money: specimen-marked prop notes' : `Australian prop money - view ${idx + 1}`}
               fill
               priority={idx === 0}
+              fetchPriority={idx === 0 ? 'high' : 'low'}
+              quality={idx === 0 ? 60 : 70}
               sizes="100vw"
               className="object-cover"
             />
@@ -135,7 +137,7 @@ export const HomeContent: React.FC = () => {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#D4AF37] shadow-lg">
             <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
-            <span className="text-[11px] font-mono-code font-bold tracking-widest uppercase text-[#B08A3A]">
+            <span className="text-[11px] font-mono-code font-bold tracking-widest uppercase text-[#8A6A12]">
               {heroSlides[heroSlide].badge}
             </span>
           </div>
@@ -193,7 +195,7 @@ export const HomeContent: React.FC = () => {
               <Link
                 key={idx}
                 href={chip.path}
-                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#F9F7F2] border border-[#EAE3DC] hover:border-[#D4AF37] text-[#6F665F] hover:text-[#1A1414] text-xs font-mono-code transition-all flex items-center gap-1.5 shadow-sm group"
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#F9F7F2] border border-[#EAE3DC] hover:border-[#D4AF37] text-[#675E57] hover:text-[#1A1414] text-xs font-mono-code transition-all flex items-center gap-1.5 shadow-sm group"
               >
                 <span>{chip.label}</span>
                 {chip.badge && (
@@ -212,11 +214,15 @@ export const HomeContent: React.FC = () => {
                 key={idx}
                 type="button"
                 onClick={() => setHeroSlide(idx)}
-                className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                  heroSlide === idx ? 'w-8 bg-[#D4AF37]' : 'w-2 bg-[#EAE3DC] hover:bg-[#D4AF37]/50'
-                }`}
+                className="group flex h-6 min-w-6 items-center justify-center cursor-pointer"
                 aria-label={`Go to slide ${idx + 1}`}
-              />
+              >
+                <span
+                  className={`block h-1.5 rounded-full transition-all ${
+                    heroSlide === idx ? 'w-8 bg-[#D4AF37]' : 'w-2 bg-[#EAE3DC] group-hover:bg-[#D4AF37]/50'
+                  }`}
+                />
+              </button>
             ))}
           </div>
         </div>
@@ -233,7 +239,7 @@ export const HomeContent: React.FC = () => {
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
                 100% Legal Specimen Props
               </p>
-              <p className="text-[11px] text-[#6F665F] mt-0.5">
+              <p className="text-[11px] text-[#675E57] mt-0.5">
                 Clearly marked cinema specimen for film & stage.
               </p>
             </div>
@@ -247,7 +253,7 @@ export const HomeContent: React.FC = () => {
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
                 AusPost Express Dispatch
               </p>
-              <p className="text-[11px] text-[#6F665F] mt-0.5">
+              <p className="text-[11px] text-[#675E57] mt-0.5">
                 Same-day dispatch before 2PM with tracking.
               </p>
             </div>
@@ -261,7 +267,7 @@ export const HomeContent: React.FC = () => {
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
                 10% Crypto Discount
               </p>
-              <p className="text-[11px] text-[#6F665F] mt-0.5">
+              <p className="text-[11px] text-[#675E57] mt-0.5">
                 Instant 10% deduction on Bitcoin & USDT.
               </p>
             </div>
@@ -275,7 +281,7 @@ export const HomeContent: React.FC = () => {
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
                 Melbourne VIC Studio
               </p>
-              <p className="text-[11px] text-[#6F665F] mt-0.5">
+              <p className="text-[11px] text-[#675E57] mt-0.5">
                 Supplying Australia's top film & TV productions.
               </p>
             </div>
@@ -320,7 +326,7 @@ export const HomeContent: React.FC = () => {
                   <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] group-hover:text-[#D4AF37] transition-colors">
                     {cat.name}
                   </h3>
-                  <p className="text-[11.5px] text-[#6F665F] leading-relaxed line-clamp-2 mt-1">
+                  <p className="text-[11.5px] text-[#675E57] leading-relaxed line-clamp-2 mt-1">
                     {cat.description}
                   </p>
                 </div>
@@ -346,7 +352,7 @@ export const HomeContent: React.FC = () => {
               FEATURED PRODUCTION PACKS
             </h2>
           </div>
-          <p className="text-[11px] text-[#6F665F] font-mono-code max-w-xs text-left sm:text-right">
+          <p className="text-[11px] text-[#675E57] font-mono-code max-w-xs text-left sm:text-right">
             Pre-strapped and vacuum-sealed for camera-ready realism.
           </p>
         </div>
@@ -363,7 +369,7 @@ export const HomeContent: React.FC = () => {
                   <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] hover:text-[#D4AF37] transition-colors leading-snug">
                     {product.name}
                   </h3>
-                  <p className="text-[11px] text-[#6F665F] leading-relaxed line-clamp-2">
+                  <p className="text-[11px] text-[#675E57] leading-relaxed line-clamp-2">
                     {product.shortDescription}
                   </p>
                 </Link>
@@ -445,25 +451,25 @@ export const HomeContent: React.FC = () => {
           <div className="pt-5 border-t border-[#EAE3DC] grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
             <div>
               <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#D4AF37] block">500+</span>
-              <span className="text-[10px] text-[#6F665F] uppercase tracking-wider font-mono-code mt-0.5 block">
+              <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Australian Productions Supplied
               </span>
             </div>
             <div>
               <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#00b67a] block">100%</span>
-              <span className="text-[10px] text-[#6F665F] uppercase tracking-wider font-mono-code mt-0.5 block">
+              <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Legal Specimen Compliance
               </span>
             </div>
             <div>
               <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#D4AF37] block">24hr</span>
-              <span className="text-[10px] text-[#6F665F] uppercase tracking-wider font-mono-code mt-0.5 block">
+              <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Express Melbourne Dispatch
               </span>
             </div>
             <div>
               <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#1A1414] block">VIC 3093</span>
-              <span className="text-[10px] text-[#6F665F] uppercase tracking-wider font-mono-code mt-0.5 block">
+              <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Australian Studio HQ
               </span>
             </div>
@@ -476,7 +482,7 @@ export const HomeContent: React.FC = () => {
         <h2 className="font-serif-luxury text-xl sm:text-2xl font-bold text-[#1A1414]">
           Prop money Australia: what we make and who it is for
         </h2>
-        <p className="text-sm text-[#6F665F] leading-relaxed">
+        <p className="text-sm text-[#675E57] leading-relaxed">
           PROPPS makes specimen-marked prop money Australia wide for film, television, theatre, photography and training.
           If you have searched for{' '}
           <Link href="/blog/prop-dollar-vs-prop-cash-vs-prop-money/" className="text-[#D4AF37] underline">prop cash or prop dollar notes</Link>,
@@ -486,7 +492,7 @@ export const HomeContent: React.FC = () => {
         </p>
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Shop Australian prop money by range</h3>
-        <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#6F665F] list-disc pl-5">
+        <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#675E57] list-disc pl-5">
           <li><Link href="/shop/new-notes/" className="text-[#D4AF37] underline">AU prop money: the New Notes range</Link>, $5 to $100</li>
           <li><Link href="/shop/film-and-tv-props/" className="text-[#D4AF37] underline">Buy film props</Link> and movie set props for sale</li>
           <li><Link href="/shop/money-stacks/" className="text-[#D4AF37] underline">Prop money stacks</Link> and bundles for big scenes</li>
@@ -498,7 +504,7 @@ export const HomeContent: React.FC = () => {
         </ul>
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Choose a denomination</h3>
-        <p className="text-sm text-[#6F665F] leading-relaxed">
+        <p className="text-sm text-[#675E57] leading-relaxed">
           <Link href="/shop/new-notes/5-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$5</Link>,{' '}
           <Link href="/shop/new-notes/10-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$10</Link>,{' '}
           <Link href="/shop/new-notes/20-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$20</Link>,{' '}
@@ -509,7 +515,7 @@ export const HomeContent: React.FC = () => {
         </p>
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Buying guides and legal answers</h3>
-        <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#6F665F] list-disc pl-5">
+        <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#675E57] list-disc pl-5">
           <li><Link href="/blog/can-you-buy-prop-money-in-australia/" className="text-[#D4AF37] underline">Can you buy prop money in Australia?</Link></li>
           <li><Link href="/blog/where-to-buy-prop-money-in-australia-legally/" className="text-[#D4AF37] underline">Where to buy prop money legally</Link></li>
           <li><Link href="/blog/realistic-prop-money-australia-what-realistic-should-mean/" className="text-[#D4AF37] underline">Realistic prop money: what it should mean</Link></li>
@@ -539,7 +545,7 @@ export const HomeContent: React.FC = () => {
           <h2 className="font-serif-luxury text-xl sm:text-2xl font-bold text-[#1A1414]">
             FREQUENTLY ASKED QUESTIONS
           </h2>
-          <p className="text-xs text-[#6F665F]">
+          <p className="text-xs text-[#675E57]">
             Direct answers regarding legal compliance, ordering thresholds, and studio dispatch.
           </p>
         </div>

@@ -81,7 +81,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
             <ProductPhoto src={product.images[0]} alt={focusKeyword ?? product.name} badge={product.badge} priority />
           </div>
 
-          <div className="p-4 bg-[#F9F7F2] rounded-xl border border-[#EAE3DC] flex items-center justify-between text-xs font-mono-code text-[#6F665F]">
+          <div className="p-4 bg-[#F9F7F2] rounded-xl border border-[#EAE3DC] flex items-center justify-between text-xs font-mono-code text-[#675E57]">
             <span className="flex items-center gap-1.5 text-[#00b67a]">
               <ShieldCheck className="w-4 h-4" />
               RBA Specimen Compliant
@@ -109,7 +109,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
               {PRODUCT_SEO[product.slug]?.h1 ?? product.name}
             </h1>
 
-            <p className="text-sm text-[#6F665F] leading-relaxed">{product.description}</p>
+            <p className="text-sm text-[#675E57] leading-relaxed">{product.description}</p>
           </div>
 
           {/* Price Box */}
@@ -118,7 +118,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
               <span className="font-mono-code text-3xl font-extrabold text-[#D4AF37]">
                 ${unitPrice} AUD
               </span>
-              <span className="text-xs text-[#6F665F] font-mono-code">EXPRESS DISPATCH</span>
+              <span className="text-xs text-[#675E57] font-mono-code">EXPRESS DISPATCH</span>
             </div>
 
             <div className="flex items-center gap-2 text-xs font-mono-code text-[#D4AF37]">
@@ -149,7 +149,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
                     >
                       <span className="text-xs font-bold text-[#1A1414] block">{bundle.label}</span>
                       {bundle.faceValue > 0 && (
-                        <span className="text-[10px] text-[#6F665F] font-mono-code block">
+                        <span className="text-[10px] text-[#675E57] font-mono-code block">
                           ${bundle.faceValue.toLocaleString()} face value
                         </span>
                       )}
@@ -211,7 +211,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
               </button>
             </div>
 
-            <p className="text-[10px] text-[#6F665F] font-mono-code text-center flex items-center justify-center gap-1.5">
+            <p className="text-[10px] text-[#675E57] font-mono-code text-center flex items-center justify-center gap-1.5">
               <ShieldCheck className="w-3 h-3 text-[#00b67a]" />
               Non-legal-tender specimen prop currency, Section 22 Crimes (Currency) Act 1981 compliant
             </p>
@@ -238,7 +238,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono-code">
                 {Object.entries(product.details).map(([key, val]) => (
                   <div key={key} className="p-2.5 bg-white rounded-lg border border-[#F7F4F0]">
-                    <span className="text-[#6F665F] uppercase block text-[10px]">{key}</span>
+                    <span className="text-[#675E57] uppercase block text-[10px]">{key}</span>
                     <span className="text-[#1A1414] font-semibold block mt-0.5">{val}</span>
                   </div>
                 ))}
@@ -255,7 +255,7 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
             <section key={section.h2} className="space-y-2">
               <h2 className="font-serif-luxury text-xl font-bold text-[#1A1414]">{section.h2}</h2>
               {section.paras.map((para) => (
-                <p key={para.slice(0, 30)} className="text-sm text-[#6F665F] leading-relaxed">
+                <p key={para.slice(0, 30)} className="text-sm text-[#675E57] leading-relaxed">
                   <InlineLinks text={para} />
                 </p>
               ))}

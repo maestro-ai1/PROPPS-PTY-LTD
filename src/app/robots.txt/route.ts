@@ -29,6 +29,7 @@ const AI_TRAINING_CRAWLERS = [
   'cohere-ai',
   'Bytespider',
   'Meta-ExternalAgent',
+  'Applebot-Extended',
 ];
 
 // A crawler that matches a specific group ignores the "*" group, so every group

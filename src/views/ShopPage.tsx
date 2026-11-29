@@ -56,7 +56,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#1A1414]">
           {currentCatObj ? (currentCatObj.h1 ?? currentCatObj.name).toUpperCase() : 'AUSTRALIAN PROP MONEY FOR SALE — FULL CATALOG'}
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-3xl leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-3xl leading-relaxed">
           {currentCatObj
             ? currentCatObj.description
             : 'Australian prop money for sale from a Melbourne studio: specimen-marked notes from $5 to $100, strapped money stacks and film packs. Orders start at $150 AUD, ship by Express Post and are free to deliver from $500. Not sure what you need? Prop money is not the same as the fake money you see in novelty shops, so check our compliance page or contact the studio.'}
@@ -72,7 +72,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
             className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${
               !category
                 ? 'bg-[#D4AF37] text-white font-bold shadow'
-                : 'bg-[#F9F7F2] text-[#6F665F] hover:bg-white border border-[#EAE3DC]'
+                : 'bg-[#F9F7F2] text-[#675E57] hover:bg-white border border-[#EAE3DC]'
             }`}
           >
             All Props ({PRODUCTS.length})
@@ -85,7 +85,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
               className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all ${
                 category === cat.slug
                   ? 'bg-[#D4AF37] text-white font-bold shadow'
-                  : 'bg-[#F9F7F2] text-[#6F665F] hover:bg-white border border-[#EAE3DC]'
+                  : 'bg-[#F9F7F2] text-[#675E57] hover:bg-white border border-[#EAE3DC]'
               }`}
             >
               {cat.name}
@@ -95,7 +95,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
 
         {/* Sort Select */}
         <div className="flex items-center gap-2 text-xs font-mono-code shrink-0">
-          <span className="text-[#6F665F]">SORT BY:</span>
+          <span className="text-[#675E57]">SORT BY:</span>
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as any)}
@@ -126,7 +126,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
                   <h2 className="font-serif-luxury text-sm font-bold text-[#1A1414] hover:text-[#D4AF37] transition-colors leading-snug">
                     {product.name}
                   </h2>
-                  <p className="text-xs text-[#6F665F] leading-relaxed line-clamp-2">
+                  <p className="text-xs text-[#675E57] leading-relaxed line-clamp-2">
                     {product.shortDescription}
                   </p>
                 </Link>
@@ -137,7 +137,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
                       <span className="text-base font-bold text-[#D4AF37]">
                         From ${product.price} AUD
                       </span>
-                      <span className="text-[10px] text-[#6F665F] block">
+                      <span className="text-[10px] text-[#675E57] block">
                         crypto: ${(product.price * 0.9).toFixed(0)} AUD
                       </span>
                     </div>
@@ -187,11 +187,11 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
             About {currentCatObj.name}
           </h2>
           {CATEGORY_BODY[currentCatObj.slug as keyof typeof CATEGORY_BODY].map((para: string) => (
-            <p key={para.slice(0, 24)} className="text-sm text-[#6F665F] leading-relaxed">
+            <p key={para.slice(0, 24)} className="text-sm text-[#675E57] leading-relaxed">
               {para}
             </p>
           ))}
-          <p className="text-sm text-[#6F665F] leading-relaxed">
+          <p className="text-sm text-[#675E57] leading-relaxed">
             How ordering works: add your items to the cart, then pay by bank transfer, PayID or crypto (10% off). We
             email an invoice and dispatch within 24 business hours of payment confirmation by Australia Post Express,
             signature required. Not sure what you need? Message the studio on WhatsApp or use the contact page and we
@@ -206,13 +206,13 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
           <h2 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
             Australia prop money for sale: how to buy
           </h2>
-          <p className="text-sm text-[#6F665F] leading-relaxed">
+          <p className="text-sm text-[#675E57] leading-relaxed">
             Buying prop money online from PROPPS is simple. Choose the range, pick a stack size and check out: orders for aus
             prop money start at $150 AUD, ship by Australia Post Express with signature on delivery and are free to deliver
             from $500. Buying prop money for a shoot, a stage show or a training exercise? Every product is a specimen-marked,
             non-legal tender prop.
           </p>
-          <p className="text-sm text-[#6F665F] leading-relaxed">
+          <p className="text-sm text-[#675E57] leading-relaxed">
             Prop money for sale here covers $5 to $100 notes, film packs, money stacks, photography sets, event packs and
             custom runs. Not sure where to start? Read{' '}
             <Link href="/blog/where-to-buy-prop-money-in-australia-legally/" className="text-[#D4AF37] underline">
@@ -233,7 +233,7 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
             <section key={section.h2} className="space-y-2">
               <h2 className="font-serif-luxury text-xl font-bold text-[#1A1414]">{section.h2}</h2>
               {section.paras.map((para) => (
-                <p key={para.slice(0, 24)} className="text-sm text-[#6F665F] leading-relaxed">
+                <p key={para.slice(0, 24)} className="text-sm text-[#675E57] leading-relaxed">
                   <InlineLinks text={para} />
                 </p>
               ))}
@@ -250,9 +250,9 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
           {CATEGORY_FAQS[currentCatObj.slug].map((faq) => (
             <div key={faq.q} className="space-y-1">
               <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">{faq.q}</h3>
-              <p className="text-sm text-[#6F665F] leading-relaxed">
+              <p className="text-sm text-[#675E57] leading-relaxed">
                 {faq.a}{' '}
-                <Link href={faq.link.href} className="text-[#D4AF37] underline hover:text-[#C5A059] transition-colors">
+                <Link href={faq.link.href} className="text-[#8A6A12] underline hover:text-[#6F5410] transition-colors">
                   {faq.link.label}
                 </Link>
               </p>
@@ -269,10 +269,10 @@ export const ShopContent: React.FC<ShopContentProps> = ({ category }) => {
             <h2 id="category-guides" className="font-serif-luxury text-xl font-bold text-[#1A1414]">
               Buying guides for {currentCatObj.name}
             </h2>
-            <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#6F665F]">
+            <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#675E57]">
               {guides.map((g) => (
                 <li key={g.slug}>
-                  <Link href={`/blog/${g.slug}/`} className="text-[#D4AF37] underline hover:text-[#C5A059] transition-colors">
+                  <Link href={`/blog/${g.slug}/`} className="text-[#8A6A12] underline hover:text-[#6F5410] transition-colors">
                     {g.title}
                   </Link>
                 </li>

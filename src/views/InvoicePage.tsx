@@ -82,7 +82,7 @@ const LineRow: React.FC<{ line: PayLine; autoQr?: boolean }> = ({ line, autoQr }
   const [showQr, setShowQr] = useState(Boolean(autoQr));
   return (
     <div className="border-b border-[#EAE3DC] py-2.5 last:border-b-0">
-      {line.label && <div className="mb-0.5 text-[11px] font-bold uppercase tracking-wider text-[#6F665F]">{line.label}</div>}
+      {line.label && <div className="mb-0.5 text-[11px] font-bold uppercase tracking-wider text-[#675E57]">{line.label}</div>}
       <div className="flex items-center gap-2">
         <div className="min-w-0 flex-1 select-all break-all font-mono text-[14px] font-semibold text-[#1A1414]">{line.value}</div>
         <button
@@ -98,7 +98,7 @@ const LineRow: React.FC<{ line: PayLine; autoQr?: boolean }> = ({ line, autoQr }
       {showQr && (
         <div className="mt-2 flex flex-col items-center gap-1">
           <QrImage value={line.value} />
-          {line.label && <span className="text-[11px] text-[#6F665F]">Scan to pay {line.label}</span>}
+          {line.label && <span className="text-[11px] text-[#675E57]">Scan to pay {line.label}</span>}
         </div>
       )}
     </div>
@@ -106,7 +106,7 @@ const LineRow: React.FC<{ line: PayLine; autoQr?: boolean }> = ({ line, autoQr }
 };
 
 const Heading: React.FC<{ id?: string; children: React.ReactNode }> = ({ id, children }) => (
-  <h2 id={id} className="border-b-2 border-[#C5A059] pb-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#B08A3A]">
+  <h2 id={id} className="border-b-2 border-[#C5A059] pb-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#8A6A12]">
     {children}
   </h2>
 );
@@ -187,12 +187,12 @@ export const InvoicePageContent: React.FC = () => {
 
           <div className="grid grid-cols-2 gap-2 rounded-xl border border-[#ECE5DC] bg-[#FDFBF7] p-4">
             <div>
-              <div className="text-[10.5px] font-bold uppercase tracking-wider text-[#6F665F]">Order number</div>
+              <div className="text-[10.5px] font-bold uppercase tracking-wider text-[#675E57]">Order number</div>
               <div className="mt-0.5 break-all font-mono text-lg font-bold">{data.ref}</div>
             </div>
             <div className="text-right">
-              <div className="text-[10.5px] font-bold uppercase tracking-wider text-[#6F665F]">Amount due</div>
-              <div className="mt-0.5 font-mono text-xl font-bold text-[#B08A3A]">
+              <div className="text-[10.5px] font-bold uppercase tracking-wider text-[#675E57]">Amount due</div>
+              <div className="mt-0.5 font-mono text-xl font-bold text-[#8A6A12]">
                 {money(data.total)} <span className="text-xs">AUD</span>
               </div>
             </div>
@@ -207,17 +207,17 @@ export const InvoicePageContent: React.FC = () => {
                 <span className="whitespace-nowrap font-mono">{money(i.price * i.quantity)}</span>
               </div>
             ))}
-            <div className="flex justify-between gap-3 py-0.5 text-[12px] text-[#6F665F]">
+            <div className="flex justify-between gap-3 py-0.5 text-[12px] text-[#675E57]">
               <span>Shipping</span>
               <span className="font-mono">{data.shippingFee > 0 ? money(data.shippingFee) : 'FREE'}</span>
             </div>
             {data.discount > 0 && (
-              <div className="flex justify-between gap-3 py-0.5 text-[12px] text-[#6F665F]">
+              <div className="flex justify-between gap-3 py-0.5 text-[12px] text-[#675E57]">
                 <span>Crypto discount</span>
                 <span className="font-mono">-{money(data.discount)}</span>
               </div>
             )}
-            <div className="mt-3 text-[11.5px] text-[#6F665F]">
+            <div className="mt-3 text-[11.5px] text-[#675E57]">
               <strong className="text-[#3A322C]">{SITE.name}</strong> · {REPLY.bizNumber ? `${REPLY.bizNumber.label} ${REPLY.bizNumber.value} · ` : ''}{CONTACT.hq}
             </div>
           </div>
@@ -230,8 +230,8 @@ export const InvoicePageContent: React.FC = () => {
             <div className="rounded-xl border-l-[3px] border-[#C5A059] bg-[#F8F6F2] px-4">
               <div className="flex items-center gap-2 border-b border-[#EAE3DC] py-2.5">
                 <div className="min-w-0 flex-1">
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#6F665F]">Amount (AUD)</div>
-                  <div className="font-mono text-[15px] font-bold text-[#B08A3A]">{money(data.total)}</div>
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-[#675E57]">Amount (AUD)</div>
+                  <div className="font-mono text-[15px] font-bold text-[#8A6A12]">{money(data.total)}</div>
                 </div>
                 <CopyButton text={data.total.toFixed(2)} />
               </div>
@@ -280,7 +280,7 @@ export const InvoicePageContent: React.FC = () => {
               </div>
             </section>
           )}
-          <p className="text-center text-[11px] leading-relaxed text-[#6F665F]">
+          <p className="text-center text-[11px] leading-relaxed text-[#675E57]">
             Non-legal tender reproduction props for motion picture, television, theatre, visual arts and simulation use only, marked SPECIMEN in accordance with the Crimes (Currency) Act 1981 Section 22.
           </p>
         </div>

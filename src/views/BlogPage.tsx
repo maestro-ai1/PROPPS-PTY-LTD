@@ -40,7 +40,7 @@ export const BlogListContent: React.FC = () => {
         <h1 className="font-serif-luxury text-3xl sm:text-5xl font-bold text-[#1A1414]">
           PROP &amp; PRODUCTION JOURNAL
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-2xl mx-auto leading-relaxed">
           Technical insights for directors of photography, prop masters, gaffers, and line producers working with reproduction Australian currency.
         </p>
       </div>
@@ -60,7 +60,7 @@ export const BlogListContent: React.FC = () => {
 
               <div className="p-6 flex-1 flex flex-col justify-between space-y-5">
                 <div className="space-y-3.5">
-                  <div className="flex items-center justify-between text-[10.5px] font-mono-code text-[#6F665F]">
+                  <div className="flex items-center justify-between text-[10.5px] font-mono-code text-[#675E57]">
                     <span className="text-[#D4AF37] font-bold uppercase px-2 py-0.5 rounded bg-[#F9F7F2] border border-[#D4AF37]/20">
                       {post.category}
                     </span>
@@ -71,7 +71,7 @@ export const BlogListContent: React.FC = () => {
                     {post.title}
                   </h2>
 
-                  <p className="text-xs text-[#6F665F] leading-relaxed line-clamp-3">
+                  <p className="text-xs text-[#675E57] leading-relaxed line-clamp-3">
                     {post.excerpt}
                   </p>
                 </div>
@@ -91,7 +91,7 @@ export const BlogListContent: React.FC = () => {
             <button
               onClick={() => handlePageChange(Math.max(1, currentPage - 1))}
               disabled={currentPage === 1}
-              className="p-2.5 rounded-xl border border-[#EAE3DC] text-[#6F665F] hover:bg-[#F9F7F2] hover:border-[#D4AF37] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
+              className="p-2.5 rounded-xl border border-[#EAE3DC] text-[#675E57] hover:bg-[#F9F7F2] hover:border-[#D4AF37] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
               aria-label="Previous page"
             >
               <ChevronLeft className="w-5 h-5" />
@@ -105,7 +105,7 @@ export const BlogListContent: React.FC = () => {
                   className={`min-w-11 h-11 rounded-xl font-mono-code text-xs font-bold transition-all ${
                     currentPage === page
                       ? 'bg-[#D4AF37] text-white shadow-lg border border-[#D4AF37]'
-                      : 'bg-white text-[#6F665F] border border-[#EAE3DC] hover:border-[#D4AF37]'
+                      : 'bg-white text-[#675E57] border border-[#EAE3DC] hover:border-[#D4AF37]'
                   }`}
                 >
                   {page}
@@ -116,7 +116,7 @@ export const BlogListContent: React.FC = () => {
             <button
               onClick={() => handlePageChange(Math.min(totalPages, currentPage + 1))}
               disabled={currentPage === totalPages}
-              className="p-2.5 rounded-xl border border-[#EAE3DC] text-[#6F665F] hover:bg-[#F9F7F2] hover:border-[#D4AF37] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
+              className="p-2.5 rounded-xl border border-[#EAE3DC] text-[#675E57] hover:bg-[#F9F7F2] hover:border-[#D4AF37] disabled:opacity-30 disabled:hover:bg-transparent transition-all"
               aria-label="Next page"
             >
               <ChevronRight className="w-5 h-5" />
@@ -134,7 +134,7 @@ export const BlogListContent: React.FC = () => {
           <h2 className="font-serif-luxury text-2xl sm:text-3xl font-bold text-[#1A1414]">
             PROP CURRENCY FAQ
           </h2>
-          <p className="text-xs text-[#6F665F] max-w-md mx-auto">
+          <p className="text-xs text-[#675E57] max-w-md mx-auto">
             Essential answers on Australian prop money legality, cinematography performance, and studio logistics.
           </p>
         </div>
@@ -164,7 +164,7 @@ export const BlogListContent: React.FC = () => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 pb-5 pt-1 text-sm text-[#6F665F] leading-relaxed animate-in fade-in slide-in-from-top-2 duration-300">
+                  <div className="px-5 pb-5 pt-1 text-sm text-[#675E57] leading-relaxed animate-in fade-in slide-in-from-top-2 duration-300">
                     <div className="border-t border-[#D4AF37]/20 pt-4">
                       {item.answer}
                     </div>
@@ -217,7 +217,7 @@ export const BlogListContent: React.FC = () => {
 const INLINE_PATTERN = /(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g;
 const LINK_MATCH = /^\[([^\]]+)\]\(([^)]+)\)$/;
 const BOLD_MATCH = /^\*\*([^*]+)\*\*$/;
-const LINK_CLASS = 'text-[#D4AF37] underline hover:text-[#C5A059] transition-colors';
+const LINK_CLASS = 'text-[#8A6A12] underline hover:text-[#6F5410] transition-colors';
 
 function renderInline(text: string) {
   return text.split(INLINE_PATTERN).map((part, i) => {
@@ -353,18 +353,18 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
             {post.category}
           </span>
           <span>·</span>
-          <span className="flex items-center gap-1 text-[#6F665F]">
+          <span className="flex items-center gap-1 text-[#675E57]">
             <Calendar className="w-3.5 h-3.5" />
             {post.date}
           </span>
           {post.updated && (
             <>
               <span>·</span>
-              <span className="text-[#6F665F]">Updated {post.updated}</span>
+              <span className="text-[#675E57]">Updated {post.updated}</span>
             </>
           )}
           <span>·</span>
-          <span className="flex items-center gap-1 text-[#6F665F]">
+          <span className="flex items-center gap-1 text-[#675E57]">
             <Clock className="w-3.5 h-3.5" />
             {post.readTime}
           </span>
@@ -374,7 +374,7 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
           {post.title}
         </h1>
 
-        <p className="text-sm text-[#6F665F] leading-relaxed">{post.excerpt}</p>
+        <p className="text-sm text-[#675E57] leading-relaxed">{post.excerpt}</p>
       </header>
 
       <BlogPhoto src={post.image} alt={post.imageAlt ?? post.title} priority />
@@ -382,7 +382,7 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
       {tocItems.length >= 3 && (
         <nav aria-label="Table of contents" className="rounded-xl border border-[#EAE3DC] bg-[#F9F7F2] p-4">
           <p className="font-mono-code text-xs font-bold text-[#D4AF37] mb-2">IN THIS GUIDE</p>
-          <ol className="list-decimal pl-5 space-y-1 text-sm text-[#6F665F]">
+          <ol className="list-decimal pl-5 space-y-1 text-sm text-[#675E57]">
             {tocItems.map((t) => (
               <li key={t}>
                 <a href={`#${t === 'Frequently asked questions' ? 'post-faqs' : headingId(t)}`} className={LINK_CLASS}>
@@ -394,7 +394,7 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
         </nav>
       )}
 
-      <article className="prose max-w-none text-[#6F665F] text-sm leading-relaxed space-y-4">
+      <article className="prose max-w-none text-[#675E57] text-sm leading-relaxed space-y-4">
         {blocks.map((block, i) => renderBlock(block, i))}
       </article>
 
@@ -406,7 +406,7 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
           {post.faqs.map((f) => (
             <div key={f.q} className="space-y-1">
               <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">{f.q}</h3>
-              <p className="text-sm text-[#6F665F] leading-relaxed">{renderInline(f.a)}</p>
+              <p className="text-sm text-[#675E57] leading-relaxed">{renderInline(f.a)}</p>
             </div>
           ))}
         </section>
@@ -445,7 +445,7 @@ export const BlogPostContent: React.FC<BlogPostContentProps> = ({ post }) => {
             <Link
               key={cat.slug}
               href={`/shop/${cat.slug}/`}
-              className="px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#F9F7F2] text-[#6F665F] hover:bg-white border border-[#EAE3DC] transition-all"
+              className="px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#F9F7F2] text-[#675E57] hover:bg-white border border-[#EAE3DC] transition-all"
             >
               Explore {cat.name} →
             </Link>

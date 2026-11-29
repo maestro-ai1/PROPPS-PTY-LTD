@@ -19,7 +19,7 @@ export const FaqContent: React.FC = () => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#1A1414]">
           FREQUENTLY ASKED QUESTIONS
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-2xl mx-auto leading-relaxed">
           Comprehensive answers covering Reserve Bank compliance, order thresholds, express Australia Post delivery, and payment procedures.
         </p>
       </div>
@@ -49,7 +49,7 @@ export const FaqContent: React.FC = () => {
               </button>
 
               {isOpen && (
-                <div className="px-5 pb-5 pt-1 text-xs sm:text-sm text-[#6F665F] leading-relaxed border-t border-[#EAE3DC] animate-fade-in">
+                <div className="px-5 pb-5 pt-1 text-xs sm:text-sm text-[#675E57] leading-relaxed border-t border-[#EAE3DC] animate-fade-in">
                   {item.answer}
                 </div>
               )}
@@ -63,7 +63,7 @@ export const FaqContent: React.FC = () => {
         <h2 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
           Have a Specific Production Question?
         </h2>
-        <p className="text-xs text-[#6F665F] max-w-md mx-auto">
+        <p className="text-xs text-[#675E57] max-w-md mx-auto">
           Our Melbourne dispatch desk is staffed weekdays from 9:00 AM to 6:00 PM AEST to assist with production timelines.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

@@ -15,7 +15,7 @@ export const AboutContent: React.FC = () => {
         <h1 className="font-serif-luxury text-3xl sm:text-5xl font-bold text-[#1A1414]">
           ABOUT {SITE.name}
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-2xl mx-auto leading-relaxed">
           PROPPS is the authorized standard in cinema-grade reproduction currency, bespoke theatrical bank props, and law enforcement training specimens across the Commonwealth of Australia.
         </p>
       </div>
@@ -69,51 +69,51 @@ export const AboutContent: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 not-prose my-6">
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">1. Founding Provenance</span>
-            <p className="text-xs text-[#6F665F]">Established 2019 in Eltham, Victoria as an incorporated proprietary limited enterprise.</p>
+            <p className="text-xs text-[#675E57]">Established 2019 in Eltham, Victoria as an incorporated proprietary limited enterprise.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">2. Victorian Headquarters</span>
-            <p className="text-xs text-[#6F665F]">Operating from Suite 4, 95 Main Road, Eltham VIC 3093 with secure packing facilities.</p>
+            <p className="text-xs text-[#675E57]">Operating from Suite 4, 95 Main Road, Eltham VIC 3093 with secure packing facilities.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">3. Quantifiable Scale</span>
-            <p className="text-xs text-[#6F665F]">Over 500 Australian productions supplied, spanning feature films to theatrical tours.</p>
+            <p className="text-xs text-[#675E57]">Over 500 Australian productions supplied, spanning feature films to theatrical tours.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">4. Crimes Act S22 Adherence</span>
-            <p className="text-xs text-[#6F665F]">Every specimen note engineered to prevent any potential confusion with legal tender.</p>
+            <p className="text-xs text-[#675E57]">Every specimen note engineered to prevent any potential confusion with legal tender.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">5. Historical Milestones</span>
-            <p className="text-xs text-[#6F665F]">From bespoke pilot orders in 2019 to nationwide express studio distribution in 2026.</p>
+            <p className="text-xs text-[#675E57]">From bespoke pilot orders in 2019 to nationwide express studio distribution in 2026.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">6. Nationwide Dispatch</span>
-            <p className="text-xs text-[#6F665F]">Australia Post Express tracked courier dispatch with mandatory signature on delivery.</p>
+            <p className="text-xs text-[#675E57]">Australia Post Express tracked courier dispatch with mandatory signature on delivery.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">7. Non-Glare Inks</span>
-            <p className="text-xs text-[#6F665F]">Formulated specifically for ARRI, RED, Sony Venice, and Blackmagic cinema sensors.</p>
+            <p className="text-xs text-[#675E57]">Formulated specifically for ARRI, RED, Sony Venice, and Blackmagic cinema sensors.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">8. Complete Denomination Suite</span>
-            <p className="text-xs text-[#6F665F]">Accurately representing $5, $10, $20, $50, and $100 denominations plus vintage series.</p>
+            <p className="text-xs text-[#675E57]">Accurately representing $5, $10, $20, $50, and $100 denominations plus vintage series.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">9. Bank-Strapped Authentication</span>
-            <p className="text-xs text-[#6F665F]">Heavy kraft paper straps featuring authentic simulation reserve banking typography.</p>
+            <p className="text-xs text-[#675E57]">Heavy kraft paper straps featuring authentic simulation reserve banking typography.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">10. Vault-Grade Heist Hardware</span>
-            <p className="text-xs text-[#6F665F]">Aluminium locking flight cases and shrink-wrapped bricks for major cinematic climaxes.</p>
+            <p className="text-xs text-[#675E57]">Aluminium locking flight cases and shrink-wrapped bricks for major cinematic climaxes.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">11. Age-Gated 18+ Access</span>
-            <p className="text-xs text-[#6F665F]">Strict adult ordering verification preventing improper use by unverified parties.</p>
+            <p className="text-xs text-[#675E57]">Strict adult ordering verification preventing improper use by unverified parties.</p>
           </div>
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-1 shadow-sm">
             <span className="text-xs font-mono-code font-bold text-[#D4AF37] block">12. Direct Studio Hotline</span>
-            <p className="text-xs text-[#6F665F]">Direct WhatsApp liaison for urgent call sheet dispatch and custom script requests.</p>
+            <p className="text-xs text-[#675E57]">Direct WhatsApp liaison for urgent call sheet dispatch and custom script requests.</p>
           </div>
         </div>
 
@@ -144,7 +144,7 @@ export const AboutContent: React.FC = () => {
         <h3 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
           Ready to Outfit Your Next Production?
         </h3>
-        <p className="text-xs text-[#6F665F] max-w-md mx-auto">
+        <p className="text-xs text-[#675E57] max-w-md mx-auto">
           Explore our complete catalog of strapped bundles, bank bricks, and locking flight cases.
         </p>
         <div className="flex justify-center gap-4">

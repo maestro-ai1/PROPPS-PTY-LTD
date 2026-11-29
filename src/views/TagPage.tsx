@@ -6,8 +6,8 @@ import { TAGS, TAG_NOTE, tagHref, relatedTags } from '../config/tags.js';
 import { Breadcrumb } from '../components/Breadcrumb.js';
 import { ProductPhoto } from '../components/ProductPhoto.js';
 
-const LINK = 'text-[#D4AF37] underline hover:text-[#C5A059] transition-colors';
-const CHIP = 'inline-block px-3 py-1.5 rounded-lg text-xs bg-[#F9F7F2] text-[#6F665F] border border-[#EAE3DC] hover:border-[#D4AF37]';
+const LINK = 'text-[#8A6A12] underline hover:text-[#6F5410] transition-colors';
+const CHIP = 'inline-block px-3 py-1.5 rounded-lg text-xs bg-[#F9F7F2] text-[#675E57] border border-[#EAE3DC] hover:border-[#D4AF37]';
 type Tag = (typeof TAGS)[number];
 
 const titleCase = (s: string) => s.replace(/\b([a-z])/g, (m) => m.toUpperCase());
@@ -17,7 +17,7 @@ export const TagsHubContent: React.FC = () => (
     <Breadcrumb items={[{ name: 'Topics', href: '/tags' }]} />
     <header className="space-y-3 border-b border-[#EAE3DC] pb-6">
       <h1 className="font-serif-luxury text-2xl sm:text-4xl font-bold text-[#1A1414] leading-tight">Prop Money Topics and Searches</h1>
-      <p className="text-sm text-[#6F665F] leading-relaxed">
+      <p className="text-sm text-[#675E57] leading-relaxed">
         Every topic below groups the PROPPS products and guides that answer one search, from movie grade prop money to play money for kids. Each topic page links on to the matching range in the <Link href="/shop/" className={LINK}>shop</Link> and to our <Link href="/blog/" className={LINK}>buying guides</Link>.
       </p>
     </header>
@@ -27,7 +27,7 @@ export const TagsHubContent: React.FC = () => (
           <h2 className="font-serif-luxury text-base font-bold text-[#1A1414]">
             <Link href={tagHref(t)} className="hover:text-[#D4AF37] transition-colors">{titleCase(t.kw)}</Link>
           </h2>
-          <p className="text-xs text-[#6F665F] leading-relaxed">{t.paras[0].slice(0, 120).replace(/\s+\S*$/, '')}...</p>
+          <p className="text-xs text-[#675E57] leading-relaxed">{t.paras[0].slice(0, 120).replace(/\s+\S*$/, '')}...</p>
         </li>
       ))}
     </ul>
@@ -43,7 +43,7 @@ export const TagContent: React.FC<{ tag: Tag }> = ({ tag }) => {
       <header className="space-y-4 border-b border-[#EAE3DC] pb-8">
         <h1 className="font-serif-luxury text-2xl sm:text-4xl font-bold text-[#1A1414] leading-tight">{tag.title.split(':')[0]}</h1>
         {tag.paras.map((p) => (
-          <p key={p.slice(0, 24)} className="text-sm text-[#6F665F] leading-relaxed">{p}</p>
+          <p key={p.slice(0, 24)} className="text-sm text-[#675E57] leading-relaxed">{p}</p>
         ))}
         <p>
           <Link href={tag.target.href} className="inline-block px-5 py-2.5 bg-gradient-to-r from-[#D4AF37] to-[#C5A059] text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow font-mono-code">
@@ -72,7 +72,7 @@ export const TagContent: React.FC<{ tag: Tag }> = ({ tag }) => {
       {tag.categories.length > 0 && (
         <section className="space-y-3" aria-labelledby="tag-ranges">
           <h2 id="tag-ranges" className="font-serif-luxury text-xl font-bold text-[#1A1414]">Ranges that fit</h2>
-          <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#6F665F]">
+          <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#675E57]">
             {tag.categories.map((c) => (
               <li key={c.slug}>
                 <Link href={`/shop/${c.slug}/`} className={LINK}>{c.name}</Link>
@@ -85,7 +85,7 @@ export const TagContent: React.FC<{ tag: Tag }> = ({ tag }) => {
 
       <section className="space-y-3" aria-labelledby="tag-guides">
         <h2 id="tag-guides" className="font-serif-luxury text-xl font-bold text-[#1A1414]">Guides on {tag.kw}</h2>
-        <ul className="space-y-3 text-sm text-[#6F665F]">
+        <ul className="space-y-3 text-sm text-[#675E57]">
           {tag.posts.map((g) => (
             <li key={g.slug}>
               <Link href={`/blog/${g.slug}/`} className={LINK}>{g.title}</Link>
@@ -109,7 +109,7 @@ export const TagContent: React.FC<{ tag: Tag }> = ({ tag }) => {
         </section>
       )}
 
-      <p className="text-xs text-[#6F665F] leading-relaxed border-t border-[#EAE3DC] pt-4">
+      <p className="text-xs text-[#675E57] leading-relaxed border-t border-[#EAE3DC] pt-4">
         {TAG_NOTE} Orders start at $150 AUD, delivery is free from $500 AUD and cryptocurrency payments receive a 10% discount. See the <Link href="/compliance/" className={LINK}>compliance page</Link>, <Link href="/shipping-policy/" className={LINK}>shipping policy</Link> and <Link href="/refund-policy/" className={LINK}>refund policy</Link>.
       </p>
     </div>

@@ -131,14 +131,14 @@ export const CryptoCheckoutContent: React.FC = () => {
   };
 
   if (state === 'loading') {
-    return <main className="flex min-h-[60vh] items-center justify-center text-sm text-[#6F665F]">Loading your crypto payment...</main>;
+    return <main className="flex min-h-[60vh] items-center justify-center text-sm text-[#675E57]">Loading your crypto payment...</main>;
   }
   if (state === 'missing' || !info) {
     return (
       <main className="flex min-h-[60vh] items-center justify-center px-4">
         <div className="max-w-md space-y-3 text-center">
           <h1 className="font-serif-luxury text-2xl text-[#1A1414]">Payment link not valid</h1>
-          <p className="text-sm text-[#6F665F]">
+          <p className="text-sm text-[#675E57]">
             Please use the button in your order email, or message us on WhatsApp {CONTACT.whatsapp}.
           </p>
         </div>
@@ -157,16 +157,16 @@ export const CryptoCheckoutContent: React.FC = () => {
         <div className="space-y-2 text-center">
           <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#D4AF37]">{SITE.name}</div>
           <h1 className="font-serif-luxury text-2xl font-bold leading-tight text-[#1A1414] sm:text-3xl">Pay with Crypto</h1>
-          <div className="text-sm text-[#6F665F]">
+          <div className="text-sm text-[#675E57]">
             Order <strong className="font-mono text-[#1A1414]">{info.ref}</strong>
           </div>
         </div>
 
         <div className="rounded-2xl border border-[#ECE5DC] bg-[#FDFBF7] p-4 text-center">
-          <div className="text-[11px] font-bold uppercase tracking-wider text-[#6F665F]">Amount to pay</div>
-          <div className="mt-1 font-mono text-2xl font-bold text-[#B08A3A]">{money(info.total)}</div>
+          <div className="text-[11px] font-bold uppercase tracking-wider text-[#675E57]">Amount to pay</div>
+          <div className="mt-1 font-mono text-2xl font-bold text-[#8A6A12]">{money(info.total)}</div>
           {info.discount > 0 && <div className="mt-1 text-xs text-[#00b67a]">10% crypto discount applied (-{money(info.discount)})</div>}
-          <p className="mt-2 text-xs text-[#6F665F]">Send the crypto equivalent of this AUD amount at the current rate.</p>
+          <p className="mt-2 text-xs text-[#675E57]">Send the crypto equivalent of this AUD amount at the current rate.</p>
         </div>
 
         {paid ? (
@@ -192,7 +192,7 @@ export const CryptoCheckoutContent: React.FC = () => {
                       setCopied(false);
                     }}
                     className={`min-h-11 rounded-lg px-1 text-xs font-bold transition-colors sm:text-sm ${
-                      coin === c.id ? 'bg-[#D4AF37] text-white shadow' : 'text-[#6F665F] hover:text-[#1A1414]'
+                      coin === c.id ? 'bg-[#D4AF37] text-white shadow' : 'text-[#675E57] hover:text-[#1A1414]'
                     }`}
                   >
                     {c.tab}
@@ -202,14 +202,14 @@ export const CryptoCheckoutContent: React.FC = () => {
 
               <div className="space-y-3 text-center">
                 <div className="text-sm font-semibold text-[#1A1414]">
-                  {active.name} <span className="font-normal text-[#6F665F]">- {active.network}</span>
+                  {active.name} <span className="font-normal text-[#675E57]">- {active.network}</span>
                 </div>
                 <div className="mx-auto flex h-[220px] w-[220px] items-center justify-center rounded-xl border border-[#E6DED3] bg-white p-2">
                   {qr ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={qr} alt={`${active.tab} payment QR code`} width={200} height={200} />
                   ) : (
-                    <span className="text-xs text-[#6F665F]">Generating QR...</span>
+                    <span className="text-xs text-[#675E57]">Generating QR...</span>
                   )}
                 </div>
                 <div className="break-all rounded-xl border border-[#EAE3DC] bg-[#F9F7F2] px-3 py-3 font-mono text-[13px] text-[#1A1414] select-all">
@@ -245,7 +245,7 @@ export const CryptoCheckoutContent: React.FC = () => {
                   <Upload className="h-7 w-7 text-[#D4AF37]" aria-hidden="true" />
                 )}
                 <span className="break-all text-sm text-[#1A1414]">{file ? file.name : 'Tap to choose a screenshot'}</span>
-                <span className="text-xs text-[#6F665F]">JPG, PNG, WebP, HEIC or PDF - up to 4MB</span>
+                <span className="text-xs text-[#675E57]">JPG, PNG, WebP, HEIC or PDF - up to 4MB</span>
               </button>
               {error && <p className="text-sm font-semibold text-red-600">{error}</p>}
               <button
@@ -270,7 +270,7 @@ export const CryptoCheckoutContent: React.FC = () => {
           </>
         )}
 
-        <p className="text-center text-[11px] leading-relaxed text-[#6F665F]">
+        <p className="text-center text-[11px] leading-relaxed text-[#675E57]">
           Non-legal tender reproduction props for motion picture, television, theatre, visual arts and simulation use only, marked SPECIMEN in accordance with the Crimes (Currency) Act 1981 Section 22.
         </p>
       </div>

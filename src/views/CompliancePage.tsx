@@ -16,16 +16,16 @@ export const ComplianceContent: React.FC = () => {
         <h1 className="font-serif-luxury text-3xl sm:text-4xl font-bold text-[#1A1414]">
           PROP MONEY AUSTRALIA LAWS &amp; COMPLIANCE
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-2xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-2xl mx-auto leading-relaxed">
           Prop money Australia laws in one place: the legal guidelines governing the design, manufacture, purchase and on-camera use of reproduction Australian currency props.
         </p>
         <p className="text-xs sm:text-sm text-[#1A1414] max-w-2xl mx-auto leading-relaxed">
           Looking for compliant, specimen-marked notes for a production?{' '}
-          <Link href="/shop/new-notes" className="font-semibold text-[#B08A3A] underline">
+          <Link href="/shop/new-notes" className="font-semibold text-[#8A6A12] underline">
             Shop New Notes
           </Link>{' '}
           or{' '}
-          <Link href="/shop/" className="font-semibold text-[#B08A3A] underline">
+          <Link href="/shop/" className="font-semibold text-[#8A6A12] underline">
             view the full catalog
           </Link>
           .
@@ -40,10 +40,10 @@ export const ComplianceContent: React.FC = () => {
             STATUTORY CRIMINAL PROHIBITION NOTICE
           </h2>
         </div>
-        <p className="text-xs text-[#6F665F] leading-relaxed">
+        <p className="text-xs text-[#675E57] leading-relaxed">
           It is an indictable Commonwealth criminal offense under Part II of the <strong>Crimes (Currency) Act 1981</strong> to manufacture, possess, utter, tender, or attempt to pass any counterfeit or reproduction currency with the intention of defrauding any person, financial institution, or merchant.
         </p>
-        <p className="text-xs text-[#6F665F] leading-relaxed">
+        <p className="text-xs text-[#675E57] leading-relaxed">
           {SITE.name} products are classified strictly as <strong>NON-LEGAL TENDER CINEMATOGRAPHIC PROPS</strong>. They carry no monetary value whatsoever, cannot be redeemed at any bank or treasury, and are sold exclusively to adults aged 18 and over for verified film, theatrical, educational, or training endeavors.
         </p>
       </div>
@@ -53,7 +53,7 @@ export const ComplianceContent: React.FC = () => {
         <h3 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
           How Our Props Adhere to Crimes (Currency) Act Section 22
         </h3>
-        <p className="text-xs text-[#6F665F] leading-relaxed">
+        <p className="text-xs text-[#675E57] leading-relaxed">
           Section 22 of the Act establishes strict criteria under which reproductions of Australian banknotes are permissible. Our production facility adheres to every required safeguard:
         </p>
 
@@ -65,7 +65,7 @@ export const ComplianceContent: React.FC = () => {
                 Prominent Disclaimers
               </h4>
             </div>
-            <p className="text-xs text-[#6F665F] leading-relaxed">
+            <p className="text-xs text-[#675E57] leading-relaxed">
               Every note bears unambiguous, indelible specimen wording stating: <em>"THIS NOTE IS NOT LEGAL TENDER - FOR CINEMATIC USE ONLY"</em> printed conspicuously across both sides.
             </p>
           </div>
@@ -77,7 +77,7 @@ export const ComplianceContent: React.FC = () => {
                 Archival Paper vs Polymer
               </h4>
             </div>
-            <p className="text-xs text-[#6F665F] leading-relaxed">
+            <p className="text-xs text-[#675E57] leading-relaxed">
               Real Australian currency is printed on specialized bi-axially oriented polymer. Our props are printed on 120gsm high-grade wood-pulp matte paper, ensuring instant tactile distinction in hand.
             </p>
           </div>
@@ -89,7 +89,7 @@ export const ComplianceContent: React.FC = () => {
                 Omission of OVD Features
               </h4>
             </div>
-            <p className="text-xs text-[#6F665F] leading-relaxed">
+            <p className="text-xs text-[#675E57] leading-relaxed">
               Our props deliberately omit holographic optically variable devices (OVDs), clear top-to-bottom windows, tactile braille bumps, and rolling-colour metallic threads.
             </p>
           </div>
@@ -101,7 +101,7 @@ export const ComplianceContent: React.FC = () => {
                 Modified Typography &amp; Portraits
               </h4>
             </div>
-            <p className="text-xs text-[#6F665F] leading-relaxed">
+            <p className="text-xs text-[#675E57] leading-relaxed">
               Historical portraits, micro-printed poetry, and Governor signatures are re-drawn and stylized with deliberate artistic discrepancies to prevent optical scanning recognition.
             </p>
           </div>
@@ -114,7 +114,7 @@ export const ComplianceContent: React.FC = () => {
           <AlertTriangle className="w-5 h-5 text-[#D4AF37]" />
           <span>On-Set Handling Protocols for Prop Masters &amp; Art Departments</span>
         </h3>
-        <ul className="text-xs space-y-2 text-[#6F665F]">
+        <ul className="text-xs space-y-2 text-[#675E57]">
           <li className="flex items-start gap-2">
             <span className="text-[#D4AF37] font-bold">•</span>
             <span>
@@ -144,7 +144,7 @@ export const ComplianceContent: React.FC = () => {
 
       {/* Contact Legal / Compliance */}
       <div className="text-center pt-6 border-t border-[#EAE3DC] space-y-3">
-        <p className="text-xs text-[#6F665F] font-mono-code">
+        <p className="text-xs text-[#675E57] font-mono-code">
           Questions regarding legal documentation or compliance paperwork for your insurer?
         </p>
         <Link

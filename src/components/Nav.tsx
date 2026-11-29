@@ -38,7 +38,7 @@ export const Nav: React.FC = () => {
                   AU PROP
                 </span>
               </div>
-              <p className="text-[10px] font-mono-code text-[#D4AF37] tracking-widest uppercase">
+              <p className="text-[10px] font-mono-code text-[#8A6A12] tracking-widest uppercase">
                 AUSTRALIAN CINEMA CURRENCY · VIC 3093
               </p>
             </div>

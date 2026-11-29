@@ -152,7 +152,7 @@ export const ConfirmPageContent: React.FC = () => {
                   <Upload className="h-7 w-7 text-[#D4AF37]" aria-hidden="true" />
                 )}
                 <span className="text-base text-[#1A1414]">{file ? file.name : 'Tap to choose a screenshot'}</span>
-                <span className="text-xs text-[#6F665F]">JPG, PNG, WebP, HEIC or PDF - up to 4MB</span>
+                <span className="text-xs text-[#675E57]">JPG, PNG, WebP, HEIC or PDF - up to 4MB</span>
               </button>
             </div>
 

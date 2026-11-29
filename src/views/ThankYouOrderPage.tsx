@@ -32,7 +32,7 @@ export const ThankYouOrderContent: React.FC = () => {
         <h1 className="font-serif-luxury text-2xl sm:text-4xl font-bold text-[#1A1414]">
           THANK YOU - YOUR ORDER HAS BEEN PLACED
         </h1>
-        <p className="text-xs sm:text-sm text-[#6F665F] max-w-lg mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-[#675E57] max-w-lg mx-auto leading-relaxed">
           {viaWhatsApp
             ? 'We have opened WhatsApp with your order details - please press Send so our Melbourne dispatch desk receives it. We will reply with your payment details.'
             : 'Your order has been received by our Melbourne dispatch desk. We will email your invoice and payment details next.'}
@@ -50,7 +50,7 @@ export const ThankYouOrderContent: React.FC = () => {
       <div className="p-6 rounded-2xl bg-[#F9F7F2] border border-[#EAE3DC] text-left space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#EAE3DC]">
           <div>
-            <span className="text-[10px] font-mono-code text-[#6F665F] uppercase block">
+            <span className="text-[10px] font-mono-code text-[#675E57] uppercase block">
               Your Order Number
             </span>
             <div className="mt-1">
@@ -59,7 +59,7 @@ export const ThankYouOrderContent: React.FC = () => {
           </div>
 
           <div>
-            <span className="text-[10px] font-mono-code text-[#6F665F] uppercase block">
+            <span className="text-[10px] font-mono-code text-[#675E57] uppercase block">
               {customerEmail ? 'Confirmation Sent To' : 'Order Channel'}
             </span>
             <span className="font-mono-code text-xs text-[#D4AF37] break-all">
@@ -73,7 +73,7 @@ export const ThankYouOrderContent: React.FC = () => {
             <Mail className="w-4 h-4" />
             <span>What Happens Next</span>
           </p>
-          <ul className="text-xs text-[#6F665F] space-y-2">
+          <ul className="text-xs text-[#675E57] space-y-2">
             <li className="flex items-start gap-2">
               <span className="text-[#D4AF37] font-bold">1.</span>
               <span>Our dispatch desk is reviewing your order and reserving your stock in Melbourne.</span>

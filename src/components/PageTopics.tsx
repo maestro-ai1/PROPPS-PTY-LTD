@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { KEYWORD_PAGES, KEYWORD_PRODUCTS } from '../config/keyword-map.js';
 import { POSTS, PRODUCTS } from '../config/site.js';
 
-const LINK = 'text-[#D4AF37] underline hover:text-[#C5A059] transition-colors';
+const LINK = 'text-[#8A6A12] underline hover:text-[#6F5410] transition-colors';
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const PAGE_GUIDE: Record<string, string> = {
@@ -64,7 +64,7 @@ export const PageTopics: React.FC<Props> = ({ target, name }) => {
         {entry.secondary.map((s: { keyword: string; intent: string }) => (
           <div key={s.keyword}>
             <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">{cap(s.keyword)}</h3>
-            <p className="text-sm text-[#6F665F] leading-relaxed mt-1">{sentence(s.intent, s.keyword)}</p>
+            <p className="text-sm text-[#675E57] leading-relaxed mt-1">{sentence(s.intent, s.keyword)}</p>
           </div>
         ))}
       </div>

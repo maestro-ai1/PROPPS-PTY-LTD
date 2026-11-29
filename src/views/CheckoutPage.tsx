@@ -88,14 +88,14 @@ export const CheckoutContent: React.FC = () => {
   };
 
   if (finished) {
-    return <main className="flex min-h-[50vh] items-center justify-center px-4 text-sm text-[#6F665F]">Placing your order...</main>;
+    return <main className="flex min-h-[50vh] items-center justify-center px-4 text-sm text-[#675E57]">Placing your order...</main>;
   }
 
   if (cart.length === 0) {
     return (
       <main className="mx-auto max-w-xl px-4 py-16 text-center">
         <h1 className="font-serif-luxury text-2xl font-bold text-[#1A1414]">Your cart is empty</h1>
-        <p className="mt-2 text-sm text-[#6F665F]">Add some prop currency and come back to check out.</p>
+        <p className="mt-2 text-sm text-[#675E57]">Add some prop currency and come back to check out.</p>
         <Link href="/shop/" className="mt-6 inline-flex min-h-11 items-center rounded-xl bg-[#D4AF37] px-6 text-sm font-bold text-white hover:bg-[#C5A059]">
           Browse the shop
         </Link>
@@ -106,7 +106,7 @@ export const CheckoutContent: React.FC = () => {
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
       <h1 className="font-serif-luxury text-2xl font-bold tracking-tight text-[#1A1414] sm:text-3xl">Checkout</h1>
-      <p className="mt-1 text-sm text-[#6F665F]">Enter your details, choose how to pay and place your order. No account needed.</p>
+      <p className="mt-1 text-sm text-[#675E57]">Enter your details, choose how to pay and place your order. No account needed.</p>
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_380px]">
         <form
@@ -175,7 +175,7 @@ export const CheckoutContent: React.FC = () => {
                   <input type="radio" name="payment" value={p.id} checked={payment === p.id} onChange={() => setPayment(p.id)} className="h-4 w-4 accent-[#D4AF37]" />
                   <span className="min-w-0 flex-1">
                     <span className="block font-bold text-[#1A1414]">{p.name}</span>
-                    <span className="block text-xs text-[#6F665F]">{p.hint}</span>
+                    <span className="block text-xs text-[#675E57]">{p.hint}</span>
                   </span>
                   {p.id === 'crypto' && <Coins className="h-4 w-4 shrink-0 text-[#D4AF37]" aria-hidden="true" />}
                 </label>
@@ -213,7 +213,7 @@ export const CheckoutContent: React.FC = () => {
         <aside aria-label="Order summary" className="h-fit rounded-2xl border border-[#EAE3DC] bg-[#F9F7F2] p-4 sm:p-5 lg:sticky lg:top-24">
           <div className="flex items-center justify-between">
             <h2 className="font-serif-luxury text-base font-bold text-[#1A1414]">Your order</h2>
-            <button type="button" onClick={clearCart} className="text-xs font-semibold text-[#6F665F] hover:text-red-600">Clear</button>
+            <button type="button" onClick={clearCart} className="text-xs font-semibold text-[#675E57] hover:text-red-600">Clear</button>
           </div>
 
           <ul className="mt-3 space-y-3">
@@ -223,18 +223,18 @@ export const CheckoutContent: React.FC = () => {
                   <p className="text-sm font-semibold leading-snug text-[#1A1414]">{i.name}</p>
                   <div className="mt-1.5 flex items-center justify-between">
                     <div className="flex items-center rounded-lg border border-[#EAE3DC] bg-white">
-                      <button type="button" onClick={() => updateQuantity(i.slug, -1)} className="flex h-9 w-9 items-center justify-center text-[#6F665F] hover:text-[#1A1414]" aria-label={`Decrease quantity of ${i.name}`}>
+                      <button type="button" onClick={() => updateQuantity(i.slug, -1)} className="flex h-9 w-9 items-center justify-center text-[#675E57] hover:text-[#1A1414]" aria-label={`Decrease quantity of ${i.name}`}>
                         <Minus className="h-3.5 w-3.5" />
                       </button>
                       <span className="w-7 text-center text-xs font-bold" aria-live="polite">{i.quantity}</span>
-                      <button type="button" onClick={() => updateQuantity(i.slug, 1)} className="flex h-9 w-9 items-center justify-center text-[#6F665F] hover:text-[#1A1414]" aria-label={`Increase quantity of ${i.name}`}>
+                      <button type="button" onClick={() => updateQuantity(i.slug, 1)} className="flex h-9 w-9 items-center justify-center text-[#675E57] hover:text-[#1A1414]" aria-label={`Increase quantity of ${i.name}`}>
                         <Plus className="h-3.5 w-3.5" />
                       </button>
                     </div>
                     <span className="font-mono text-sm font-bold text-[#1A1414]">${(i.price * i.quantity).toLocaleString()}</span>
                   </div>
                 </div>
-                <button type="button" onClick={() => removeFromCart(i.slug)} className="p-1.5 text-[#6F665F] hover:text-red-600" aria-label={`Remove ${i.name}`}>
+                <button type="button" onClick={() => removeFromCart(i.slug)} className="p-1.5 text-[#675E57] hover:text-red-600" aria-label={`Remove ${i.name}`}>
                   <Trash2 className="h-4 w-4" />
                 </button>
               </li>
@@ -242,10 +242,10 @@ export const CheckoutContent: React.FC = () => {
           </ul>
 
           <dl className="mt-4 space-y-1.5 border-t border-[#EAE3DC] pt-3 text-sm">
-            <div className="flex justify-between"><dt className="text-[#6F665F]">Subtotal</dt><dd className="font-semibold">${subtotal.toFixed(2)}</dd></div>
-            <div className="flex justify-between"><dt className="text-[#6F665F]">Express Australia Post</dt><dd className={shippingFee === 0 ? 'font-bold text-[#00b67a]' : 'font-semibold'}>{shippingFee === 0 ? 'FREE' : `$${shippingFee.toFixed(2)}`}</dd></div>
-            {discount > 0 && <div className="flex justify-between font-semibold text-[#B08A3A]"><dt>Crypto discount (10%)</dt><dd>-${discount.toFixed(2)}</dd></div>}
-            <div className="flex justify-between border-t border-[#EAE3DC] pt-2 text-base font-bold"><dt>Total (AUD)</dt><dd className="text-[#B08A3A]">${total.toFixed(2)}</dd></div>
+            <div className="flex justify-between"><dt className="text-[#675E57]">Subtotal</dt><dd className="font-semibold">${subtotal.toFixed(2)}</dd></div>
+            <div className="flex justify-between"><dt className="text-[#675E57]">Express Australia Post</dt><dd className={shippingFee === 0 ? 'font-bold text-[#00b67a]' : 'font-semibold'}>{shippingFee === 0 ? 'FREE' : `$${shippingFee.toFixed(2)}`}</dd></div>
+            {discount > 0 && <div className="flex justify-between font-semibold text-[#8A6A12]"><dt>Crypto discount (10%)</dt><dd>-${discount.toFixed(2)}</dd></div>}
+            <div className="flex justify-between border-t border-[#EAE3DC] pt-2 text-base font-bold"><dt>Total (AUD)</dt><dd className="text-[#8A6A12]">${total.toFixed(2)}</dd></div>
           </dl>
 
           {belowMin && (
@@ -259,11 +259,11 @@ export const CheckoutContent: React.FC = () => {
               <Truck className="h-4 w-4 text-[#D4AF37]" aria-hidden="true" />Add ${toFree.toLocaleString()} for free express shipping.
             </p>
           )}
-          <p className="mt-3 flex items-start gap-2 text-xs text-[#6F665F]">
+          <p className="mt-3 flex items-start gap-2 text-xs text-[#675E57]">
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#00b67a]" aria-hidden="true" />
             Dispatched from Melbourne VIC 3093 by Australia Post Express with signature on delivery.
           </p>
-          <p className="mt-3 text-[11px] leading-relaxed text-[#6F665F]">
+          <p className="mt-3 text-[11px] leading-relaxed text-[#675E57]">
             Non-legal tender reproduction props for motion picture, television, theatre, visual arts and simulation use only, marked SPECIMEN in accordance with the Crimes (Currency) Act 1981 Section 22.
           </p>
         </aside>
