@@ -233,7 +233,7 @@ export const HomeContent: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] hover:border-[#D4AF37] transition-all flex items-center gap-3.5 shadow-sm">
             <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#00b67a]/40 flex items-center justify-center shrink-0">
-              <ShieldCheck className="w-5 h-5 text-[#00b67a]" />
+              <ShieldCheck className="w-5 h-5 text-[#007a53]" />
             </div>
             <div>
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
@@ -246,8 +246,8 @@ export const HomeContent: React.FC = () => {
           </div>
 
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] hover:border-[#D4AF37] transition-all flex items-center gap-3.5 shadow-sm">
-            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#D4AF37]">
-              <Truck className="w-5 h-5 text-[#D4AF37]" />
+            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#8A6A12]">
+              <Truck className="w-5 h-5 text-[#8A6A12]" />
             </div>
             <div>
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
@@ -260,7 +260,7 @@ export const HomeContent: React.FC = () => {
           </div>
 
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] hover:border-[#D4AF37] transition-all flex items-center gap-3.5 shadow-sm">
-            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#D4AF37]">
+            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#8A6A12]">
               <Percent className="w-5 h-5 text-[#C5A059]" />
             </div>
             <div>
@@ -274,8 +274,8 @@ export const HomeContent: React.FC = () => {
           </div>
 
           <div className="p-4 rounded-xl bg-white border border-[#EAE3DC] hover:border-[#D4AF37] transition-all flex items-center gap-3.5 shadow-sm">
-            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#D4AF37]">
-              <Building2 className="w-5 h-5 text-[#D4AF37]" />
+            <div className="w-10 h-10 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center shrink-0 text-[#8A6A12]">
+              <Building2 className="w-5 h-5 text-[#8A6A12]" />
             </div>
             <div>
               <p className="font-serif-luxury font-bold text-xs uppercase tracking-wider text-[#1A1414]">
@@ -300,7 +300,7 @@ export const HomeContent: React.FC = () => {
               EXPLORE PROP CURRENCY CATEGORIES
             </h2>
           </div>
-          <Link href="/shop/" className="text-xs font-mono-code font-bold text-[#D4AF37] hover:underline flex items-center gap-1">
+          <Link href="/shop/" className="text-xs font-mono-code font-bold text-[#8A6A12] hover:underline flex items-center gap-1">
             <span>View All Categories</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </Link>
@@ -323,7 +323,7 @@ export const HomeContent: React.FC = () => {
 
               <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
                 <div>
-                  <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] group-hover:text-[#D4AF37] transition-colors">
+                  <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] group-hover:text-[#8A6A12] transition-colors">
                     {cat.name}
                   </h3>
                   <p className="text-[11.5px] text-[#675E57] leading-relaxed line-clamp-2 mt-1">
@@ -331,7 +331,7 @@ export const HomeContent: React.FC = () => {
                   </p>
                 </div>
 
-                <div className="pt-2.5 border-t border-[#F7F4F0] flex items-center justify-between text-xs font-mono-code text-[#D4AF37]">
+                <div className="pt-2.5 border-t border-[#F7F4F0] flex items-center justify-between text-xs font-mono-code text-[#8A6A12]">
                   <span>Explore Props</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -366,7 +366,7 @@ export const HomeContent: React.FC = () => {
 
               <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
                 <Link href={`/shop/${product.category}/${product.slug}`} className="space-y-1 block">
-                  <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] hover:text-[#D4AF37] transition-colors leading-snug">
+                  <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] hover:text-[#8A6A12] transition-colors leading-snug">
                     {product.name}
                   </h3>
                   <p className="text-[11px] text-[#675E57] leading-relaxed line-clamp-2">
@@ -377,14 +377,14 @@ export const HomeContent: React.FC = () => {
                 <div className="pt-2.5 border-t border-[#F7F4F0] space-y-2.5">
                   <div className="flex items-center justify-between font-mono-code">
                     <div>
-                      <span className="text-sm font-bold text-[#D4AF37]">
+                      <span className="text-sm font-bold text-[#8A6A12]">
                         From ${product.price} AUD
                       </span>
                       <span className="text-[9.5px] text-[#8A6A12] block font-semibold">
                         Crypto: ${(product.price * 0.9).toFixed(0)} AUD (-10%)
                       </span>
                     </div>
-                    <span className="text-[9.5px] text-[#00b67a] font-bold bg-[#00b67a]/10 px-2 py-0.5 rounded border border-[#00b67a]/30">
+                    <span className="text-[9.5px] text-[#007a53] font-bold bg-[#00b67a]/10 px-2 py-0.5 rounded border border-[#00b67a]/30">
                       DISPATCH 24H
                     </span>
                   </div>
@@ -422,7 +422,7 @@ export const HomeContent: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="p-6 sm:p-10 rounded-2xl bg-gradient-to-b from-[#FAF9F6] via-white to-[#F9F7F2] border border-[#EAE3DC] shadow-xl relative overflow-hidden space-y-6">
           <div className="max-w-3xl space-y-2">
-            <span className="text-xs font-mono-code font-bold tracking-widest text-[#D4AF37] uppercase block">
+            <span className="text-xs font-mono-code font-bold tracking-widest text-[#8A6A12] uppercase block">
               Authority, Origin &amp; Compliance Standards
             </span>
             <h2 className="font-serif-luxury text-xl sm:text-3xl font-bold text-[#1A1414] leading-tight">
@@ -437,7 +437,7 @@ export const HomeContent: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3.5">
             {BRAND.differentiation.map((diff, idx) => (
               <div key={idx} className="p-4 rounded-xl bg-white border border-[#EAE3DC] space-y-2 shadow-sm">
-                <div className="w-7 h-7 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center text-[#D4AF37] text-xs font-bold font-mono-code">
+                <div className="w-7 h-7 rounded-lg bg-[#F9F7F2] border border-[#D4AF37]/50 flex items-center justify-center text-[#8A6A12] text-xs font-bold font-mono-code">
                   0{idx + 1}
                 </div>
                 <p className="text-[11.5px] text-[#2C2420] leading-relaxed font-medium">
@@ -450,19 +450,19 @@ export const HomeContent: React.FC = () => {
           {/* Scale & Footprint Metrics */}
           <div className="pt-5 border-t border-[#EAE3DC] grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
             <div>
-              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#D4AF37] block">500+</span>
+              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#8A6A12] block">500+</span>
               <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Australian Productions Supplied
               </span>
             </div>
             <div>
-              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#00b67a] block">100%</span>
+              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#007a53] block">100%</span>
               <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Legal Specimen Compliance
               </span>
             </div>
             <div>
-              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#D4AF37] block">24hr</span>
+              <span className="font-mono-code text-xl sm:text-2xl font-bold text-[#8A6A12] block">24hr</span>
               <span className="text-[10px] text-[#675E57] uppercase tracking-wider font-mono-code mt-0.5 block">
                 Express Melbourne Dispatch
               </span>
@@ -485,7 +485,7 @@ export const HomeContent: React.FC = () => {
         <p className="text-sm text-[#675E57] leading-relaxed">
           PROPPS makes specimen-marked prop money Australia wide for film, television, theatre, photography and training.
           If you have searched for{' '}
-          <Link href="/blog/prop-dollar-vs-prop-cash-vs-prop-money/" className="text-[#D4AF37] underline">prop cash or prop dollar notes</Link>,
+          <Link href="/blog/prop-dollar-vs-prop-cash-vs-prop-money/" className="text-[#8A6A12] underline">prop cash or prop dollar notes</Link>,
           props money or au props, you are in the right place: the range runs from single $5 notes to vault-sized stacks,
           all printed on matte paper and never spendable. Our studio in Eltham, Melbourne has supplied props Australia wide
           to more than 500 productions since 2019.
@@ -493,53 +493,53 @@ export const HomeContent: React.FC = () => {
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Shop Australian prop money by range</h3>
         <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#675E57] list-disc pl-5">
-          <li><Link href="/shop/new-notes/" className="text-[#D4AF37] underline">AU prop money: the New Notes range</Link>, $5 to $100</li>
-          <li><Link href="/shop/film-and-tv-props/" className="text-[#D4AF37] underline">Buy film props</Link> and movie set props for sale</li>
-          <li><Link href="/shop/money-stacks/" className="text-[#D4AF37] underline">Prop money stacks</Link> and bundles for big scenes</li>
-          <li><Link href="/shop/photography-props/" className="text-[#D4AF37] underline">Photography props Australia</Link> for cash-style shots</li>
-          <li><Link href="/shop/event-and-party-props/" className="text-[#D4AF37] underline">Play money Australia</Link> for events and games</li>
-          <li><Link href="/shop/custom-and-branded-props/" className="text-[#D4AF37] underline">Custom prop money</Link> for brands and agencies</li>
-          <li><Link href="/wholesale/" className="text-[#D4AF37] underline">Wholesale prop money</Link> for studios, 10% to 30% off</li>
-          <li><Link href="/shop/" className="text-[#D4AF37] underline">Australian prop money for sale</Link>: the full shop</li>
+          <li><Link href="/shop/new-notes/" className="text-[#8A6A12] underline">AU prop money: the New Notes range</Link>, $5 to $100</li>
+          <li><Link href="/shop/film-and-tv-props/" className="text-[#8A6A12] underline">Buy film props</Link> and movie set props for sale</li>
+          <li><Link href="/shop/money-stacks/" className="text-[#8A6A12] underline">Prop money stacks</Link> and bundles for big scenes</li>
+          <li><Link href="/shop/photography-props/" className="text-[#8A6A12] underline">Photography props Australia</Link> for cash-style shots</li>
+          <li><Link href="/shop/event-and-party-props/" className="text-[#8A6A12] underline">Play money Australia</Link> for events and games</li>
+          <li><Link href="/shop/custom-and-branded-props/" className="text-[#8A6A12] underline">Custom prop money</Link> for brands and agencies</li>
+          <li><Link href="/wholesale/" className="text-[#8A6A12] underline">Wholesale prop money</Link> for studios, 10% to 30% off</li>
+          <li><Link href="/shop/" className="text-[#8A6A12] underline">Australian prop money for sale</Link>: the full shop</li>
         </ul>
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Choose a denomination</h3>
         <p className="text-sm text-[#675E57] leading-relaxed">
-          <Link href="/shop/new-notes/5-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$5</Link>,{' '}
-          <Link href="/shop/new-notes/10-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$10</Link>,{' '}
-          <Link href="/shop/new-notes/20-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$20</Link>,{' '}
-          <Link href="/shop/new-notes/50-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$50</Link> and{' '}
-          <Link href="/shop/new-notes/100-australian-prop-money-for-sale/" className="text-[#D4AF37] underline">$100 prop notes</Link>,
+          <Link href="/shop/new-notes/5-australian-prop-money-for-sale/" className="text-[#8A6A12] underline">$5</Link>,{' '}
+          <Link href="/shop/new-notes/10-australian-prop-money-for-sale/" className="text-[#8A6A12] underline">$10</Link>,{' '}
+          <Link href="/shop/new-notes/20-australian-prop-money-for-sale/" className="text-[#8A6A12] underline">$20</Link>,{' '}
+          <Link href="/shop/new-notes/50-australian-prop-money-for-sale/" className="text-[#8A6A12] underline">$50</Link> and{' '}
+          <Link href="/shop/new-notes/100-australian-prop-money-for-sale/" className="text-[#8A6A12] underline">$100 prop notes</Link>,
           each with specimen markings. Not sure which suits your scene? Read{' '}
-          <Link href="/blog/best-australian-banknote-denominations-for-film-and-tv-scenes/" className="text-[#D4AF37] underline">the best denominations for film and TV</Link>.
+          <Link href="/blog/best-australian-banknote-denominations-for-film-and-tv-scenes/" className="text-[#8A6A12] underline">the best denominations for film and TV</Link>.
         </p>
 
         <h3 className="font-serif-luxury text-base font-bold text-[#1A1414]">Buying guides and legal answers</h3>
         <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-[#675E57] list-disc pl-5">
-          <li><Link href="/blog/can-you-buy-prop-money-in-australia/" className="text-[#D4AF37] underline">Can you buy prop money in Australia?</Link></li>
-          <li><Link href="/blog/where-to-buy-prop-money-in-australia-legally/" className="text-[#D4AF37] underline">Where to buy prop money legally</Link></li>
-          <li><Link href="/blog/realistic-prop-money-australia-what-realistic-should-mean/" className="text-[#D4AF37] underline">Realistic prop money: what it should mean</Link></li>
-          <li><Link href="/blog/props-for-filming-ordering-prop-currency-for-a-shoot/" className="text-[#D4AF37] underline">Props for filming: how to order</Link></li>
-          <li><Link href="/blog/cheap-prop-money-what-you-are-really-paying-for/" className="text-[#D4AF37] underline">Cheap prop money: what you pay for</Link></li>
-          <li><Link href="/blog/prop-money-for-music-videos-in-australia/" className="text-[#D4AF37] underline">Prop money for music videos</Link></li>
-          <li><Link href="/blog/how-much-is-a-million-dollars-in-prop-money/" className="text-[#D4AF37] underline">How much is a million dollars in prop money?</Link></li>
-          <li><Link href="/blog/australian-polymer-prop-money-vs-paper-prop-notes/" className="text-[#D4AF37] underline">Polymer vs paper prop money</Link></li>
-          <li><Link href="/blog/australian-play-money-where-to-buy-and-what-to-check/" className="text-[#D4AF37] underline">Australian play money: where to buy</Link></li>
-          <li><Link href="/blog/fake-money-for-parties-casino-nights-birthdays-weddings/" className="text-[#D4AF37] underline">Fake money for parties and casino nights</Link></li>
-          <li><Link href="/blog/can-you-take-prop-money-on-a-plane-in-australia/" className="text-[#D4AF37] underline">Can you take prop money on a plane?</Link></li>
-          <li><Link href="/blog/fake-money-for-classroom-play-money-lessons-by-year-level/" className="text-[#D4AF37] underline">Fake money for the classroom</Link></li>
-          <li><Link href="/blog/monetary-toys-and-play-money-sets-for-kids/" className="text-[#D4AF37] underline">Monetary toys and play money sets</Link></li>
-          <li><Link href="/blog/is-it-illegal-to-buy-prop-money-australia/" className="text-[#D4AF37] underline">Is it illegal to buy prop money?</Link></li>
-          <li><Link href="/compliance/" className="text-[#D4AF37] underline">Prop money Australia laws: compliance guide</Link></li>
-          <li><Link href="/shipping-policy/" className="text-[#D4AF37] underline">Express Post shipping and dispatch</Link></li>
-          <li><Link href="/refund-policy/" className="text-[#D4AF37] underline">Refunds in 3 to 8 business days</Link></li>
+          <li><Link href="/blog/can-you-buy-prop-money-in-australia/" className="text-[#8A6A12] underline">Can you buy prop money in Australia?</Link></li>
+          <li><Link href="/blog/where-to-buy-prop-money-in-australia-legally/" className="text-[#8A6A12] underline">Where to buy prop money legally</Link></li>
+          <li><Link href="/blog/realistic-prop-money-australia-what-realistic-should-mean/" className="text-[#8A6A12] underline">Realistic prop money: what it should mean</Link></li>
+          <li><Link href="/blog/props-for-filming-ordering-prop-currency-for-a-shoot/" className="text-[#8A6A12] underline">Props for filming: how to order</Link></li>
+          <li><Link href="/blog/cheap-prop-money-what-you-are-really-paying-for/" className="text-[#8A6A12] underline">Cheap prop money: what you pay for</Link></li>
+          <li><Link href="/blog/prop-money-for-music-videos-in-australia/" className="text-[#8A6A12] underline">Prop money for music videos</Link></li>
+          <li><Link href="/blog/how-much-is-a-million-dollars-in-prop-money/" className="text-[#8A6A12] underline">How much is a million dollars in prop money?</Link></li>
+          <li><Link href="/blog/australian-polymer-prop-money-vs-paper-prop-notes/" className="text-[#8A6A12] underline">Polymer vs paper prop money</Link></li>
+          <li><Link href="/blog/australian-play-money-where-to-buy-and-what-to-check/" className="text-[#8A6A12] underline">Australian play money: where to buy</Link></li>
+          <li><Link href="/blog/fake-money-for-parties-casino-nights-birthdays-weddings/" className="text-[#8A6A12] underline">Fake money for parties and casino nights</Link></li>
+          <li><Link href="/blog/can-you-take-prop-money-on-a-plane-in-australia/" className="text-[#8A6A12] underline">Can you take prop money on a plane?</Link></li>
+          <li><Link href="/blog/fake-money-for-classroom-play-money-lessons-by-year-level/" className="text-[#8A6A12] underline">Fake money for the classroom</Link></li>
+          <li><Link href="/blog/monetary-toys-and-play-money-sets-for-kids/" className="text-[#8A6A12] underline">Monetary toys and play money sets</Link></li>
+          <li><Link href="/blog/is-it-illegal-to-buy-prop-money-australia/" className="text-[#8A6A12] underline">Is it illegal to buy prop money?</Link></li>
+          <li><Link href="/compliance/" className="text-[#8A6A12] underline">Prop money Australia laws: compliance guide</Link></li>
+          <li><Link href="/shipping-policy/" className="text-[#8A6A12] underline">Express Post shipping and dispatch</Link></li>
+          <li><Link href="/refund-policy/" className="text-[#8A6A12] underline">Refunds in 3 to 8 business days</Link></li>
         </ul>
       </section>
 
       {/* SECTION 6: FAQ ACCORDION (COMPACT) */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="text-center space-y-1.5">
-          <span className="text-xs font-mono-code font-bold tracking-widest text-[#D4AF37] uppercase block">
+          <span className="text-xs font-mono-code font-bold tracking-widest text-[#8A6A12] uppercase block">
             Common Inquiries
           </span>
           <h2 className="font-serif-luxury text-xl sm:text-2xl font-bold text-[#1A1414]">
@@ -562,7 +562,7 @@ export const HomeContent: React.FC = () => {
                   className="w-full p-3.5 sm:p-4 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer"
                 >
                   <span className="font-semibold text-xs sm:text-sm text-[#1A1414]">{item.question}</span>
-                  <span className="w-5 h-5 rounded-full bg-[#F9F7F2] flex items-center justify-center text-[#D4AF37] text-xs font-bold shrink-0">
+                  <span className="w-5 h-5 rounded-full bg-[#F9F7F2] flex items-center justify-center text-[#8A6A12] text-xs font-bold shrink-0">
                     {isOpen ? '−' : '+'}
                   </span>
                 </button>
