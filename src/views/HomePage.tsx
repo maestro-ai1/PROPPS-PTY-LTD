@@ -293,7 +293,7 @@ export const HomeContent: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-3 border-b border-[#EAE3DC] pb-3">
           <div>
-            <span className="text-[10.5px] font-mono-code font-bold uppercase tracking-widest text-[#D4AF37] block mb-1">
+            <span className="text-[10.5px] font-mono-code font-bold uppercase tracking-widest text-[#8A6A12] block mb-1">
               Cinema & Television Catalog
             </span>
             <h2 className="font-serif-luxury text-xl sm:text-2xl font-bold text-[#1A1414]">
@@ -316,7 +316,7 @@ export const HomeContent: React.FC = () => {
               {/* Product Frame standard 4:3 */}
               <div className="relative overflow-hidden">
                 <CategoryPhoto src={cat.image} alt={cat.name} />
-                <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-[#00b67a] text-white font-mono-code text-[9.5px] font-bold shadow-md">
+                <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-[#007a53] text-white font-mono-code text-[9.5px] font-bold shadow-md">
                   CINEMA GRADE
                 </div>
               </div>
@@ -345,7 +345,7 @@ export const HomeContent: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-3 border-b border-[#EAE3DC] pb-3">
           <div>
-            <span className="text-[10.5px] font-mono-code font-bold uppercase tracking-widest text-[#D4AF37] block mb-1">
+            <span className="text-[10.5px] font-mono-code font-bold uppercase tracking-widest text-[#8A6A12] block mb-1">
               Best Selling Studio Props
             </span>
             <h2 className="font-serif-luxury text-xl sm:text-2xl font-bold text-[#1A1414]">
@@ -380,7 +380,7 @@ export const HomeContent: React.FC = () => {
                       <span className="text-sm font-bold text-[#D4AF37]">
                         From ${product.price} AUD
                       </span>
-                      <span className="text-[9.5px] text-[#C5A059] block font-semibold">
+                      <span className="text-[9.5px] text-[#8A6A12] block font-semibold">
                         Crypto: ${(product.price * 0.9).toFixed(0)} AUD (-10%)
                       </span>
                     </div>
@@ -582,7 +582,7 @@ export const HomeContent: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
         <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#F9F7F2] via-white to-[#F9F7F2] border-2 border-[#D4AF37]/50 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="space-y-1.5 text-center md:text-left">
-            <div className="inline-block px-2 py-0.5 rounded bg-[#00b67a] text-white font-mono-code text-[9.5px] font-bold tracking-wider uppercase mb-1">
+            <div className="inline-block px-2 py-0.5 rounded bg-[#007a53] text-white font-mono-code text-[9.5px] font-bold tracking-wider uppercase mb-1">
               FAST SAME-DAY DISPATCH
             </div>
             <h3 className="font-serif-luxury text-lg sm:text-xl font-bold text-[#1A1414]">

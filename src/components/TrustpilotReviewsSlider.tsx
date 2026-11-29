@@ -163,13 +163,13 @@ export const TrustpilotReviewsSlider: React.FC = () => {
           {/* Left: Overall Trustpilot Metric */}
           <div className="space-y-1.5">
             <div className="flex items-center gap-2">
-              <span className="text-[11px] font-mono-code font-bold uppercase tracking-widest text-[#D4AF37] flex items-center gap-1.5">
-                <span className="inline-block w-2 h-2 rounded-full bg-[#00b67a] animate-pulse" />
+              <span className="text-[11px] font-mono-code font-bold uppercase tracking-widest text-[#8A6A12] flex items-center gap-1.5">
+                <span className="inline-block w-2 h-2 rounded-full bg-[#007a53] animate-pulse" />
                 Verified Production Reviews
               </span>
               <span className="text-[#EAE3DC]">•</span>
               <div className="inline-flex items-center gap-1.5 bg-white px-2.5 py-0.5 rounded border border-[#EAE3DC]">
-                <div className="w-3.5 h-3.5 bg-[#00b67a] flex items-center justify-center rounded-[2px]">
+                <div className="w-3.5 h-3.5 bg-[#007a53] flex items-center justify-center rounded-[2px]">
                   <Star className="w-2.5 h-2.5 fill-white text-white" />
                 </div>
                 <span className="text-xs font-bold tracking-tight text-[#1A1414] font-sans">
@@ -190,7 +190,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                 out of 5 on{' '}
                 <strong className="text-[#1A1414] font-semibold font-sans">Trustpilot</strong>{' '}
                 based on{' '}
-                <strong className="text-[#D4AF37] font-mono-code">
+                <strong className="text-[#8A6A12] font-mono-code">
                   {reviews.length + 172} reviews
                 </strong>
               </div>
@@ -208,7 +208,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={() => setShowStatsModal(true)}
               className="px-3.5 py-2 rounded-xl bg-white hover:bg-[#F9F7F2] text-[#1A1414] text-xs font-mono-code font-semibold border border-[#EAE3DC] hover:border-[#D4AF37]/50 flex items-center gap-2 transition-all cursor-pointer shadow-sm"
             >
-              <SlidersHorizontal className="w-3.5 h-3.5 text-[#D4AF37]" />
+              <SlidersHorizontal className="w-3.5 h-3.5 text-[#8A6A12]" />
               <span>Rating Breakdown</span>
             </button>
 
@@ -243,11 +243,11 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                   onClick={() => setActiveCategory(tab.id)}
                   className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-all flex items-center gap-1.5 cursor-pointer ${
                     isActive
-                      ? 'bg-[#00b67a]/10 text-[#00b67a] border border-[#00b67a]/40 shadow-sm font-semibold'
+                      ? 'bg-[#00b67a]/10 text-[#007a53] border border-[#00b67a]/40 shadow-sm font-semibold'
                       : 'bg-white text-[#6F665F] hover:text-[#1A1414] border border-[#EAE3DC]'
                   }`}
                 >
-                  <Icon className="w-3 h-3 text-[#D4AF37]" />
+                  <Icon className="w-3 h-3 text-[#8A6A12]" />
                   <span>{tab.label}</span>
                 </button>
               );
@@ -264,7 +264,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={() => setActiveRatingFilter('all')}
               className={`px-2 py-0.5 rounded text-[10.5px] font-mono-code transition-colors cursor-pointer ${
                 activeRatingFilter === 'all'
-                  ? 'bg-[#F9F7F2] text-[#D4AF37] font-bold border border-[#D4AF37]/50'
+                  ? 'bg-[#F9F7F2] text-[#8A6A12] font-bold border border-[#D4AF37]/50'
                   : 'text-[#6F665F] hover:text-[#1A1414]'
               }`}
             >
@@ -275,7 +275,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={() => setActiveRatingFilter(5)}
               className={`px-2 py-0.5 rounded text-[10.5px] font-mono-code flex items-center gap-1 transition-colors cursor-pointer ${
                 activeRatingFilter === 5
-                  ? 'bg-[#00b67a]/10 text-[#00b67a] font-bold border border-[#00b67a]/30'
+                  ? 'bg-[#00b67a]/10 text-[#007a53] font-bold border border-[#00b67a]/30'
                   : 'text-[#6F665F] hover:text-[#1A1414]'
               }`}
             >
@@ -286,7 +286,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={() => setActiveRatingFilter(4)}
               className={`px-2 py-0.5 rounded text-[10.5px] font-mono-code flex items-center gap-1 transition-colors cursor-pointer ${
                 activeRatingFilter === 4
-                  ? 'bg-[#00b67a]/10 text-[#00b67a] font-bold border border-[#00b67a]/30'
+                  ? 'bg-[#00b67a]/10 text-[#007a53] font-bold border border-[#00b67a]/30'
                   : 'text-[#6F665F] hover:text-[#1A1414]'
               }`}
             >
@@ -297,8 +297,8 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={() => setActiveRatingFilter('critical')}
               className={`px-2 py-0.5 rounded text-[10.5px] font-mono-code flex items-center gap-1 transition-colors cursor-pointer ${
                 activeRatingFilter === 'critical'
-                  ? 'bg-[#00b67a]/10 text-[#00b67a] font-bold border border-[#00b67a]/40'
-                  : 'text-[#6F665F] hover:text-[#00b67a]'
+                  ? 'bg-[#00b67a]/10 text-[#007a53] font-bold border border-[#00b67a]/40'
+                  : 'text-[#6F665F] hover:text-[#007a53]'
               }`}
               title="Includes authentic 3★, 2★, and 1★ customer reviews and studio resolutions"
             >
@@ -321,7 +321,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                 setActiveCategory('all');
                 setActiveRatingFilter('all');
               }}
-              className="text-xs font-mono-code text-[#D4AF37] hover:underline"
+              className="text-xs font-mono-code text-[#8A6A12] hover:underline"
             >
               Reset Filters
             </button>
@@ -356,13 +356,13 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                         </div>
 
                         {/* Verified Badge */}
-                        <div className="flex items-center gap-1 text-[10.5px] font-mono-code text-[#00b67a] mb-1.5">
-                          <CheckCircle2 className="w-3 h-3 text-[#00b67a] shrink-0" />
+                        <div className="flex items-center gap-1 text-[10.5px] font-mono-code text-[#007a53] mb-1.5">
+                          <CheckCircle2 className="w-3 h-3 text-[#007a53] shrink-0" />
                           <span className="font-semibold truncate">Verified Client</span>
                         </div>
 
                         {/* Title - strictly single line clamp for uniform height */}
-                        <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] leading-snug line-clamp-1 group-hover:text-[#D4AF37] transition-colors mb-1.5" title={review.title}>
+                        <h3 className="font-serif-luxury text-sm font-bold text-[#1A1414] leading-snug line-clamp-1 group-hover:text-[#8A6A12] transition-colors mb-1.5" title={review.title}>
                           "{review.title}"
                         </h3>
 
@@ -374,9 +374,9 @@ export const TrustpilotReviewsSlider: React.FC = () => {
 
                       {/* Company Reply snippet if present */}
                       {review.companyReply && (
-                        <div className="my-1 px-2 py-1 rounded bg-[#F9F7F2] border-l-2 border-[#00b67a] text-[10px] text-[#00b67a] line-clamp-1 flex items-center gap-1">
-                          <CornerDownRight className="w-2.5 h-2.5 shrink-0 text-[#00b67a]" />
-                          <span className="font-bold text-[#00b67a]">Reply:</span>
+                        <div className="my-1 px-2 py-1 rounded bg-[#F9F7F2] border-l-2 border-[#00b67a] text-[10px] text-[#007a53] line-clamp-1 flex items-center gap-1">
+                          <CornerDownRight className="w-2.5 h-2.5 shrink-0 text-[#007a53]" />
+                          <span className="font-bold text-[#007a53]">Reply:</span>
                           <span className="truncate text-[#6F665F]">{review.companyReply.text}</span>
                         </div>
                       )}
@@ -387,7 +387,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                           <span className="font-semibold text-xs text-[#1A1414] truncate">
                             {review.author}
                           </span>
-                          <span className="text-[9px] font-mono-code px-1.5 py-0.5 rounded bg-[#F9F7F2] text-[#D4AF37] border border-[#D4AF37]/20 uppercase shrink-0">
+                          <span className="text-[9px] font-mono-code px-1.5 py-0.5 rounded bg-[#F9F7F2] text-[#8A6A12] border border-[#D4AF37]/20 uppercase shrink-0">
                             {review.category.replace('-', ' ')}
                           </span>
                         </div>
@@ -398,8 +398,8 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                         </div>
 
                         {review.productionType && (
-                          <div className="text-[9.5px] text-[#00b67a] font-mono-code flex items-center gap-1 truncate">
-                            <ShieldCheck className="w-2.5 h-2.5 text-[#00b67a] shrink-0" />
+                          <div className="text-[9.5px] text-[#007a53] font-mono-code flex items-center gap-1 truncate">
+                            <ShieldCheck className="w-2.5 h-2.5 text-[#007a53] shrink-0" />
                             <span className="truncate">{review.productionType}</span>
                           </div>
                         )}
@@ -420,7 +420,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={handlePrev}
               disabled={filteredReviews.length <= cardsPerPage}
               aria-label="Previous reviews slide"
-              className="w-9 h-9 rounded-xl bg-white hover:bg-[#F9F7F2] disabled:opacity-30 disabled:cursor-not-allowed border border-[#EAE3DC] flex items-center justify-center text-[#1A1414] hover:text-[#D4AF37] transition-colors cursor-pointer shadow-md"
+              className="w-9 h-9 rounded-xl bg-white hover:bg-[#F9F7F2] disabled:opacity-30 disabled:cursor-not-allowed border border-[#EAE3DC] flex items-center justify-center text-[#1A1414] hover:text-[#8A6A12] transition-colors cursor-pointer shadow-md"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -429,7 +429,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               onClick={handleNext}
               disabled={filteredReviews.length <= cardsPerPage}
               aria-label="Next reviews slide"
-              className="w-9 h-9 rounded-xl bg-white hover:bg-[#F9F7F2] disabled:opacity-30 disabled:cursor-not-allowed border border-[#EAE3DC] flex items-center justify-center text-[#1A1414] hover:text-[#D4AF37] transition-colors cursor-pointer shadow-md"
+              className="w-9 h-9 rounded-xl bg-white hover:bg-[#F9F7F2] disabled:opacity-30 disabled:cursor-not-allowed border border-[#EAE3DC] flex items-center justify-center text-[#1A1414] hover:text-[#8A6A12] transition-colors cursor-pointer shadow-md"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -438,7 +438,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
             <button
               type="button"
               onClick={() => setIsPaused(!isPaused)}
-              className="px-2.5 py-1.5 rounded-xl bg-white hover:bg-[#F9F7F2] border border-[#EAE3DC] text-[10.5px] font-mono-code text-[#6F665F] hover:text-[#D4AF37] flex items-center gap-1.5 transition-colors cursor-pointer"
+              className="px-2.5 py-1.5 rounded-xl bg-white hover:bg-[#F9F7F2] border border-[#EAE3DC] text-[10.5px] font-mono-code text-[#6F665F] hover:text-[#8A6A12] flex items-center gap-1.5 transition-colors cursor-pointer"
               title={isPaused ? 'Resume auto-sliding' : 'Pause auto-sliding'}
             >
               {isPaused ? <Play className="w-3 h-3" /> : <Pause className="w-3 h-3" />}
@@ -474,7 +474,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
             <strong className="text-[#1A1414]">
               {Math.min(currentIndex + cardsPerPage, filteredReviews.length)}
             </strong>{' '}
-            of <strong className="text-[#D4AF37]">{filteredReviews.length}</strong> reviews
+            of <strong className="text-[#8A6A12]">{filteredReviews.length}</strong> reviews
           </div>
         </div>
       </div>
@@ -486,13 +486,13 @@ export const TrustpilotReviewsSlider: React.FC = () => {
             <button
               type="button"
               onClick={() => setShowStatsModal(false)}
-              className="absolute top-4 right-4 text-[#6F665F] hover:text-[#D4AF37] p-1 rounded-lg"
+              className="absolute top-4 right-4 text-[#6F665F] hover:text-[#8A6A12] p-1 rounded-lg"
             >
               <X className="w-5 h-5" />
             </button>
 
             <div className="space-y-1">
-              <span className="text-xs font-mono-code text-[#D4AF37] font-bold uppercase tracking-wider">
+              <span className="text-xs font-mono-code text-[#8A6A12] font-bold uppercase tracking-wider">
                 Audited Performance
               </span>
               <h3 className="font-serif-luxury text-lg font-bold text-[#1A1414]">
@@ -502,7 +502,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
 
             {/* Big Summary Score */}
             <div className="flex items-center gap-4 p-3.5 rounded-xl bg-[#F9F7F2] border border-[#EAE3DC]">
-              <div className="text-3xl font-mono-code font-bold text-[#D4AF37]">
+              <div className="text-3xl font-mono-code font-bold text-[#8A6A12]">
                 {REVIEWS_STATS.averageRating}
               </div>
               <div className="space-y-0.5">
@@ -524,7 +524,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               ].map((item) => (
                 <div key={item.star} className="flex items-center gap-2.5 text-xs font-mono-code">
                   <span className="w-12 text-[#6F665F] flex items-center gap-1">
-                    {item.star} <Star className="w-3 h-3 fill-[#00b67a] text-[#00b67a]" />
+                    {item.star} <Star className="w-3 h-3 fill-[#00b67a] text-[#007a53]" />
                   </span>
                   <div className="flex-1 h-2.5 rounded-full bg-[#F7F4F0] overflow-hidden">
                     <div
@@ -545,19 +545,19 @@ export const TrustpilotReviewsSlider: React.FC = () => {
             <div className="pt-3 border-t border-[#F7F4F0] grid grid-cols-2 gap-2.5 text-xs">
               <div className="p-2.5 rounded-lg bg-white border border-[#EAE3DC]">
                 <span className="text-[#6F665F] block text-[10.5px]">Product Quality</span>
-                <span className="font-mono-code text-sm font-bold text-[#D4AF37]">4.9 / 5.0</span>
+                <span className="font-mono-code text-sm font-bold text-[#8A6A12]">4.9 / 5.0</span>
               </div>
               <div className="p-2.5 rounded-lg bg-white border border-[#EAE3DC]">
                 <span className="text-[#6F665F] block text-[10.5px]">Customer Service</span>
-                <span className="font-mono-code text-sm font-bold text-[#D4AF37]">4.8 / 5.0</span>
+                <span className="font-mono-code text-sm font-bold text-[#8A6A12]">4.8 / 5.0</span>
               </div>
               <div className="p-2.5 rounded-lg bg-white border border-[#EAE3DC]">
                 <span className="text-[#6F665F] block text-[10.5px]">Shipping Reliability</span>
-                <span className="font-mono-code text-sm font-bold text-[#D4AF37]">4.4 / 5.0</span>
+                <span className="font-mono-code text-sm font-bold text-[#8A6A12]">4.4 / 5.0</span>
               </div>
               <div className="p-2.5 rounded-lg bg-white border border-[#EAE3DC]">
                 <span className="text-[#6F665F] block text-[10.5px]">Wholesale B2B</span>
-                <span className="font-mono-code text-sm font-bold text-[#D4AF37]">4.9 / 5.0</span>
+                <span className="font-mono-code text-sm font-bold text-[#8A6A12]">4.9 / 5.0</span>
               </div>
             </div>
 
@@ -579,13 +579,13 @@ export const TrustpilotReviewsSlider: React.FC = () => {
             <button
               type="button"
               onClick={() => setShowReviewModal(false)}
-              className="absolute top-4 right-4 text-[#6F665F] hover:text-[#D4AF37] p-1 rounded-lg"
+              className="absolute top-4 right-4 text-[#6F665F] hover:text-[#8A6A12] p-1 rounded-lg"
             >
               <X className="w-5 h-5" />
             </button>
 
             <div className="space-y-1">
-              <span className="text-xs font-mono-code text-[#D4AF37] font-bold uppercase tracking-wider">
+              <span className="text-xs font-mono-code text-[#8A6A12] font-bold uppercase tracking-wider">
                 Production Community Feedback
               </span>
               <h3 className="font-serif-luxury text-xl font-bold text-[#1A1414]">
@@ -598,7 +598,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
 
             {submittedReview ? (
               <div className="p-6 text-center rounded-xl bg-[#F9F7F2] border border-[#D4AF37]/40 space-y-2.5">
-                <CheckCircle2 className="w-10 h-10 text-[#00b67a] mx-auto animate-bounce" />
+                <CheckCircle2 className="w-10 h-10 text-[#007a53] mx-auto animate-bounce" />
                 <h4 className="font-serif-luxury text-base font-bold text-[#1A1414]">
                   Review Published &amp; Added to Slider!
                 </h4>
@@ -610,7 +610,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
               <form onSubmit={handleReviewSubmit} className="space-y-3.5">
                 {/* Star Rating Picker */}
                 <div>
-                  <label className="block text-xs font-mono-code text-[#D4AF37] uppercase tracking-wider mb-1">
+                  <label className="block text-xs font-mono-code text-[#8A6A12] uppercase tracking-wider mb-1">
                     Your Overall Rating
                   </label>
                   <div className="flex items-center gap-1.5">
@@ -621,7 +621,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
                         onClick={() => setNewRating(star)}
                         className={`w-8 h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer ${
                           star <= newRating
-                            ? 'bg-[#00b67a] text-white shadow-md'
+                            ? 'bg-[#007a53] text-white shadow-md'
                             : 'bg-[#F9F7F2] text-[#6F665F] hover:bg-white border border-[#EAE3DC]'
                         }`}
                       >
@@ -644,7 +644,7 @@ export const TrustpilotReviewsSlider: React.FC = () => {
 
                 {/* Category Selection */}
                 <div>
-                  <label className="block text-xs font-mono-code text-[#D4AF37] uppercase tracking-wider mb-1">
+                  <label className="block text-xs font-mono-code text-[#8A6A12] uppercase tracking-wider mb-1">
                     Feedback Category
                   </label>
                   <select

@@ -30,7 +30,7 @@ export const ProductionTypesMarquee: React.FC = () => {
           {track.map((type, idx) => (
             <span
               key={`${type}-${idx}`}
-              className="font-serif-luxury text-base sm:text-lg font-bold uppercase tracking-widest text-[#C5A059] whitespace-nowrap"
+              className="font-serif-luxury text-base sm:text-lg font-bold uppercase tracking-widest text-[#8A6A12] whitespace-nowrap"
             >
               {type}
             </span>
