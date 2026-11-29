@@ -1,6 +1,7 @@
 // src/components/JsonLd.tsx
 import React from 'react';
 import { SITE, BRAND, PRODUCTS, CATEGORIES, FAQ, SHOP, CONTACT } from '../config/site.js';
+import { REVIEWS_STATS, REVIEWS_DATA } from '../data/reviews.js';
 
 const TELEPHONE = CONTACT.phone.replace(/\s+/g, '');
 const CONTACT_POINT = {
@@ -130,6 +131,21 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
             seller: { '@type': 'Organization', name: SITE.name },
           },
       category: data.category,
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: String(REVIEWS_STATS.averageRating),
+        bestRating: '5',
+        worstRating: '1',
+        ratingCount: String(REVIEWS_STATS.totalReviews),
+        reviewCount: String(REVIEWS_STATS.totalReviews),
+      },
+      review: {
+        '@type': 'Review',
+        author: { '@type': 'Person', name: REVIEWS_DATA[0].author },
+        reviewRating: { '@type': 'Rating', ratingValue: String(REVIEWS_DATA[0].rating), bestRating: '5', worstRating: '1' },
+        name: REVIEWS_DATA[0].title,
+        reviewBody: REVIEWS_DATA[0].comment,
+      },
     };
   } else if (type === 'faq') {
     const faqItems: Array<{ question: string; answer: string }> = data ?? FAQ;
