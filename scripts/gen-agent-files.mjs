@@ -429,7 +429,14 @@ const vercelJson = {
       has: [{ type: "host", value: `www.${DOMAIN}` }],
       destination: `https://${DOMAIN}/:path*`,
       permanent: true
-    }
+    },
+    // Old hosts that still point at this project: send every path to the new domain with a permanent redirect.
+    ...["proppsptyltd.com.au", "www.proppsptyltd.com.au", "propps-pty-ltd.vercel.app"].map((host) => ({
+      source: "/:path*",
+      has: [{ type: "host", value: host }],
+      destination: `https://${DOMAIN}/:path*`,
+      permanent: true
+    }))
   ],
   headers: [
     {

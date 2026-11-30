@@ -1,6 +1,6 @@
 # Prop Money Australia — Production-Ready SEO Strategy
 **Prepared as:** Senior E-Commerce SEO Specialist & Technical Content Strategist (AU retail / film-production prop-currency niche)
-**Site:** proppsptyltd.com.au · **Market:** Australia · **Currency:** AUD
+**Site:** aupropmoney.com · **Market:** Australia · **Currency:** AUD
 **Data source:** Real AU keyword data pulled from `australian-prop-money_keywords bank.csv` (30,003 rows) and the original 395-keyword file, both already filtered for niche relevance and audited in `docs/keyword-map.md`. No fabricated volume/KD figures — every number below traces back to that dataset.
 
 ---

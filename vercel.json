@@ -12,6 +12,39 @@
       ],
       "destination": "https://aupropmoney.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "proppsptyltd.com.au"
+        }
+      ],
+      "destination": "https://aupropmoney.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.proppsptyltd.com.au"
+        }
+      ],
+      "destination": "https://aupropmoney.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "propps-pty-ltd.vercel.app"
+        }
+      ],
+      "destination": "https://aupropmoney.com/:path*",
+      "permanent": true
     }
   ],
   "headers": [

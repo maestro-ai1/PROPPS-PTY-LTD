@@ -217,7 +217,7 @@ fake money stacks · money stack australia · australian money bundles · prop d
 buy fake money stacks · money bundle amounts australia
 
 ### Live SEO Audit — Google PageSpeed Insights / Lighthouse (mobile, homepage, 2026-09-23)
-Real automated audit run against `https://proppsptyltd.com.au/` (not estimated):
+Real automated audit run against `https://aupropmoney.com/` (not estimated):
 
 | Category | Score |
 |---|---|
