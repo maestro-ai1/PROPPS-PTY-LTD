@@ -79,7 +79,15 @@ function buildMarkdown(pathname: string): string | null {
   return null;
 }
 
+const OLD_HOSTS = ['proppsptyltd.com.au', 'www.proppsptyltd.com.au', 'propps-pty-ltd.vercel.app'];
+
 export function middleware(request: NextRequest) {
+  // Old hostnames that still reach this project: send every URL to the same path on the new domain.
+  const host = (request.headers.get('host') ?? '').toLowerCase().split(':')[0];
+  if (OLD_HOSTS.includes(host)) {
+    const target = new URL(request.nextUrl.pathname + request.nextUrl.search, 'https://aupropmoney.com');
+    return NextResponse.redirect(target, 301);
+  }
   if (wantsMarkdown(request)) {
     const content = buildMarkdown(request.nextUrl.pathname);
     if (content) {
@@ -94,5 +102,8 @@ export function middleware(request: NextRequest) {
 export const config = {
   matcher: [
     '/((?!api/|_next/|images/|js/|\\.well-known/|favicon\\.ico|robots\\.txt|sitemap\\.xml|llms\\.txt|auth\\.md).*)',
+    '/robots.txt',
+    '/sitemap.xml',
+    '/llms.txt',
   ],
 };
