@@ -6,9 +6,9 @@ import { HomeContent } from '../views/HomePage.js';
 import { PageTopics } from '../components/PageTopics.js';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Australian Prop Money for Film & TV | PROPPS Melbourne' },
+  title: { absolute: 'Australian Prop Money: Buy Online From $115 | PROPPS' },
   description:
-    'Cinema-grade Australian prop money for film, TV, theatre and photo shoots. Specimen-marked, made in Melbourne, Express dispatch nationwide. From $150.',
+    'Buy Australian prop money online: specimen-marked notes and stacks for film, TV and photo shoots. From $115, orders from $150, free delivery $500+.',
   keywords: SITE.keywords,
 };
 

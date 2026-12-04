@@ -648,32 +648,32 @@ export const CATEGORY_FAQS = {
 export const PRODUCT_SEO = {
   "5-australian-prop-money-for-sale": {
     "h1": "5 Dollar Note Australia — Prop Money for Sale",
-    "title": "5 Dollar Note Australia | Prop Money for Sale",
+    "title": "5 Dollar Note Australia | Prop Money from $115",
     "what": "5 dollar note Australia prop notes"
   },
   "10-australian-prop-money-for-sale": {
     "h1": "Australian 10 Dollar Note — Prop Money for Sale",
-    "title": "Australian 10 Dollar Note | Prop Money for Sale",
+    "title": "Australian 10 Dollar Note | Prop Money from $115",
     "what": "Australian 10 dollar note prop notes"
   },
   "20-australian-prop-money-for-sale": {
     "h1": "20 Dollar Note Australia — Prop Money for Sale",
-    "title": "20 Dollar Note Australia | Prop Money for Sale",
+    "title": "20 Dollar Note Australia | Prop Money from $115",
     "what": "20 dollar note Australia prop notes"
   },
   "50-australian-prop-money-for-sale": {
     "h1": "50 Dollar Note Australia — Prop Money for Sale",
-    "title": "50 Dollar Note Australia | Prop Money for Sale",
+    "title": "50 Dollar Note Australia | Prop Money from $115",
     "what": "50 dollar note Australia prop notes"
   },
   "100-australian-prop-money-for-sale": {
     "h1": "Australian 100 Dollar Note — Prop Money for Sale",
-    "title": "Australian 100 Dollar Note | Prop Money for Sale",
+    "title": "Australian 100 Dollar Note | Prop Money from $115",
     "what": "Australian 100 dollar note prop notes"
   },
   "film-and-tv-prop-currency-pack": {
     "h1": "Prop Money for Film — Film & TV Prop Currency Pack",
-    "title": "Prop Money for Film | Film & TV Prop Currency Pack",
+    "title": "Prop Money for Film | Film & TV Pack from $115",
     "what": "prop money for film and TV"
   },
   "bulk-money-stack-pack": {
@@ -693,7 +693,7 @@ export const PRODUCT_SEO = {
   },
   "party-cash-cannon-kit": {
     "h1": "Cash Gun — Party Money Gun and Cash Cannon Kit",
-    "title": "Cash Gun | Party Money Gun and Cash Cannon Kit",
+    "title": "Cash Gun $345 | Party Money Gun and Cash Cannon Kit",
     "what": "cash gun and party money gun kits"
   },
   "custom-and-branded-prop-currency": {
@@ -2406,9 +2406,9 @@ export const POSTS = [
   {
     "slug": "money-gun-australia-how-a-cash-cannon-works-and-party-rules",
     "title": "Money Gun Australia: How a Cash Cannon Works, What to Load It With and Party Rules",
-    "seoTitle": "Money Gun Australia: How a Cash Cannon Works and Rules",
+    "seoTitle": "Money Gun Australia: Buy a Cash Cannon Kit for $345",
     "primary": "money gun australia",
-    "excerpt": "Money gun Australia guide: how a cash cannon works, which notes are safe to fire, party rules and how to photograph it without making it look like real cash.",
+    "excerpt": "Money gun Australia: buy our cash cannon kit for $345 with party play notes, and see how it works, what is safe to fire and which party rules apply.",
     "category": "Buying Guide",
     "date": "2026-11-13",
     "readTime": "9 min read",
@@ -2448,7 +2448,7 @@ export const POSTS = [
         "a": "Yes, and the kit is made for it: fire the play notes for action and use the separate specimen-marked stack for still shots. Add a caption that the money is a prop. See our [content creator guidelines](/blog/prop-money-for-content-creators-social-media-and-photoshoot-guidelines/)."
       }
     ],
-    "updated": "2026-11-13"
+    "updated": "2026-12-04"
   },
   {
     "slug": "play-money-kmart-vs-a-prop-money-supplier-what-to-buy-in-australia",
@@ -2777,9 +2777,9 @@ export const POSTS = [
   {
     "slug": "fake-money-for-film-what-productions-should-use-and-how-to-buy-it-legally",
     "title": "Fake Money for Film: What Productions Should Use and How to Buy It Legally in Australia",
-    "seoTitle": "Fake Money for Film: What to Use and Buy Legally",
+    "seoTitle": "Fake Money for Film: Buy Marked Prop Notes from $115",
     "primary": "fake money for film",
-    "excerpt": "Searching fake money for film? Learn the difference between fake money and prop money, what Australian productions use, and how to buy marked prop notes.",
+    "excerpt": "Fake money for film, bought legally: marked prop notes from $115 for Australian productions, $150 minimum order and free delivery over $500.",
     "category": "Buying Guide",
     "date": "2026-11-28",
     "readTime": "9 min read",
@@ -2818,7 +2818,7 @@ export const POSTS = [
         "a": "Yes, with care: inform venue staff, keep paperwork and count notes in and out. See the [Section 22 guide](/blog/crimes-currency-act-1981-rba-prop-money-guidelines/)."
       }
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-12-04"
   },
   {
     "slug": "night-at-the-casino-party-play-money-games-and-setup-for-a-casino-night",
@@ -2870,9 +2870,9 @@ export const POSTS = [
   {
     "slug": "monopoly-money-amounts-every-denomination-and-how-many-notes-are-in-the-bank",
     "title": "Monopoly Money Amounts: Every Denomination and How Many Notes Are in the Bank",
-    "seoTitle": "Monopoly Money Amounts: Denominations and Bank Notes",
+    "seoTitle": "Monopoly Money Amounts: $1,500 Start and Note Counts",
     "primary": "money amounts for monopoly",
-    "excerpt": "Money amounts for Monopoly: every denomination, how many of each note the bank holds, what each player gets and how to top up a worn set with play money.",
+    "excerpt": "Monopoly money amounts: players start with $1,500 in the standard edition. See each denomination, bank counts and play money to replace lost notes.",
     "category": "Buying Guide",
     "date": "2026-11-28",
     "readTime": "8 min read",
@@ -2911,7 +2911,7 @@ export const POSTS = [
         "a": "Yes, when it is clearly play money and used as such. See the [compliance page](/compliance/)."
       }
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-12-04"
   },
   {
     "slug": "fake-money-for-sale-in-australia-realistic-fake-money-notes-for-film-photos-and-parties",
