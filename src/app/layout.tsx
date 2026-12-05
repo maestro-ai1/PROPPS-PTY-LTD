@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: siteUrl,
-    siteName: SITE.name,
+    siteName: 'PROPPS',
     locale: 'en_AU',
     images: [OG_IMAGE],
   },
@@ -76,6 +76,14 @@ export const metadata: Metadata = {
   },
   verification: {
     google: SITE.gscVerification,
+  },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon-96.png', sizes: '96x96', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
 };
 
