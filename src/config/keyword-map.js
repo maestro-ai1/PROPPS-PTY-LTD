@@ -196,6 +196,11 @@ export const KEYWORD_POSTS = {
   // 2026-11-28 owner decision: fake-money head terms (owner has the final say on KD)
   'fake-money-for-sale-in-australia-realistic-fake-money-notes-for-film-photos-and-parties': k('fake money', 'C', 1600, 31),
   'fake-australian-money-buy-realistic-fake-australian-notes-for-sets-shoots-and-parties': k('fake australian money', 'I', 720, 29),
+  // 2026-12-05 buyer batch (Semrush AU, strictly T and C)
+  'prop-sales-near-me-buy-prop-money-online-anywhere-in-australia': k('prop sales near me', 'T', 1600, 13),
+  'movie-props-for-sale-in-australia-cash-props-for-film-and-tv': k('movie props for sale', 'T', 110, 28),
+  'prop-shop-online-in-australia-what-to-buy-for-cash-scenes': k('prop shop', 'C', 170, 28),
+  'prop-american-money-vs-australian-prop-money-what-to-buy': k('prop american money', 'C', 110, 18),
 }
 
 // Keywords researched on 2026-10-20 that are deliberately NOT mapped, with the reason (nothing omitted).
@@ -206,12 +211,12 @@ export const KEYWORD_HOLD = [
   { keyword: 'confetti cannon', intent: 'I/C', vol: 1300, kd: 9, type: 'pool', reason: 'Informational, and we do not stock confetti cannons (to-source list)' },
   { keyword: 'money gun party / money gun toy / money shooter / money spray gun / fake money gun / make it rain money gun / toy money gun / money gun australia / prop money gun', intent: 'I/T', vol: 30, kd: 28, type: 'copy', reason: '10 to 30 searches each, same meaning as the mapped secondaries; copy wording only' },
   { keyword: 'buy money gun / cash cannon australia / money gun for sale / money gun for party / money gun for kids / money gun kit', intent: 'T', vol: 0, kd: 22, type: 'copy', reason: 'Under 10 searches; copy wording only' },
-  { keyword: 'prop american money', intent: 'C', vol: 110, kd: 17, type: 'pool', reason: 'We sell AUD only. USD prop line would unlock this plus fake american money prop and british prop money' },
   { keyword: 'prop hire melbourne', intent: 'C', vol: 170, kd: 15, type: 'pool', reason: 'We sell, not hire. A short-hire service would unlock this and prop hire sydney (140/29)' },
   { keyword: 'prop money', intent: 'C', vol: 480, kd: 33, type: 'pool', reason: 'KD over 28. Supporting copy now; target after the head terms rank and links build' },
   { keyword: 'imitation money', intent: 'I', vol: 1300, kd: 38, type: 'pool', reason: 'KD 38 (was 25). Supporting copy only' },
   { keyword: '$5 note australia', intent: 'I', vol: 320, kd: 44, type: 'pool', reason: 'KD 44. Covered by 5 dollar note australia (880/21)' },
-  { keyword: 'movie props', intent: 'C', vol: 260, kd: 49, type: 'pool', reason: 'KD 49 and generic props we do not stock' },
+  { keyword: 'movie props', intent: 'C', vol: 260, kd: 17, type: 'copy', reason: '2026-12-05: KD now 17. Secondary wording in the movie props for sale post' },
+  { keyword: 'film props for sale / prop shop store / the prop shop / prop sale / prop sales / money guns', intent: 'T/C', vol: 90, kd: 28, type: 'copy', reason: '2026-12-05: secondary wording in the movie props for sale, prop shop and prop sales near me posts; money guns stays on the cash cannon kit pages' },
   { keyword: 'money for teaching', intent: 'I', vol: 70, kd: 35, type: 'pool', reason: 'KD 35' },
   { keyword: 'movie money', intent: 'I', vol: 30, kd: 44, type: 'pool', reason: 'KD 44' },
   { keyword: 'money forgery', intent: 'I', vol: 1600, kd: 39, type: 'excluded', reason: 'Crime-intent informational term, brand-safety risk' },
