@@ -141,8 +141,8 @@ export const CATEGORIES = [
     description: 'AU prop money for film, TV and photography: our current-series Australian prop notes across all five denominations, printed double-sided on premium archival paper.',
     image: 'new-notes.jpeg',
     h1: 'AU Prop Money — Buy Prop Money Australia, New Notes Collection',
-    seoTitle: 'AU Prop Money | Buy Prop Money Australia',
-    seoDescription: 'Buy AU prop money in all five denominations, $5 to $100. Specimen-marked prop notes for film, TV and photography, dispatched from Melbourne. Orders from $150.'
+    seoTitle: 'AU Prop Money | Buy in Australia From $115',
+    seoDescription: 'Buy AU prop money from $115: all five denominations, $5 to $100. Specimen-marked notes for film, TV and photo shoots, dispatched from Melbourne.'
   },
   {
     slug: 'film-and-tv-props',
