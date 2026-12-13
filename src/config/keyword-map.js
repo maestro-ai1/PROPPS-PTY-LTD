@@ -58,8 +58,8 @@ export const KEYWORD_PAGES = {
     secondary: [k('prop australian money', 'I/C', 140, 2), k('fake australian money prop', 'I/C', 140, 25), k('prop money au', 'I/C', 70, 24), k('best prop money', 'I/C', 20, 23), k('buy prop money australia', 'T', 0, 16)],
   },
   '/shop/film-and-tv-props': {
-    focus: k('buy film props', 'T', 90, 17),
-    secondary: [k('movie set props for sale', 'T', 90, 4), k('realistic money', 'C', 210, 28), k('movie prop money', 'T', 20, 9), k('buy movie props online australia', 'T', null, 9), k('movie props for sale australia', 'T', 40, 2)],
+    focus: k('movie props for sale', 'T', 110, 28),
+    secondary: [k('buy film props', 'T', 90, 17), k('movie set props for sale', 'T', 90, 4), k('realistic money', 'C', 210, 28), k('movie prop money', 'T', 20, 9), k('movie props for sale australia', 'T', 40, 2)],
   },
   '/shop/money-stacks': {
     focus: k('prop money stacks', 'I/T', 20, 18),
@@ -198,7 +198,7 @@ export const KEYWORD_POSTS = {
   'fake-australian-money-buy-realistic-fake-australian-notes-for-sets-shoots-and-parties': k('fake australian money', 'I', 720, 29),
   // 2026-12-05 buyer batch (Semrush AU, strictly T and C)
   'prop-sales-near-me-buy-prop-money-online-anywhere-in-australia': k('prop sales near me', 'T', 1600, 13),
-  'movie-props-for-sale-in-australia-cash-props-for-film-and-tv': k('movie props for sale', 'T', 110, 28),
+  'movie-props-for-sale-in-australia-cash-props-for-film-and-tv': k('movie props', 'C', 260, 17),
   'prop-shop-online-in-australia-what-to-buy-for-cash-scenes': k('prop shop', 'C', 170, 28),
   'prop-american-money-vs-australian-prop-money-what-to-buy': k('prop american money', 'C', 110, 18),
 }
@@ -215,7 +215,7 @@ export const KEYWORD_HOLD = [
   { keyword: 'prop money', intent: 'C', vol: 480, kd: 33, type: 'pool', reason: 'KD over 28. Supporting copy now; target after the head terms rank and links build' },
   { keyword: 'imitation money', intent: 'I', vol: 1300, kd: 38, type: 'pool', reason: 'KD 38 (was 25). Supporting copy only' },
   { keyword: '$5 note australia', intent: 'I', vol: 320, kd: 44, type: 'pool', reason: 'KD 44. Covered by 5 dollar note australia (880/21)' },
-  { keyword: 'movie props', intent: 'C', vol: 260, kd: 17, type: 'copy', reason: '2026-12-05: KD now 17. Secondary wording in the movie props for sale post' },
+  { keyword: 'buy movie props online australia', intent: 'T', vol: null, kd: 9, type: 'copy', reason: '2026-12-13: no volume; moved out of the film and TV category secondaries when movie props for sale became its primary. Wording only' },
   { keyword: 'film props for sale / prop shop store / the prop shop / prop sale / prop sales / money guns', intent: 'T/C', vol: 90, kd: 28, type: 'copy', reason: '2026-12-05: secondary wording in the movie props for sale, prop shop and prop sales near me posts; money guns stays on the cash cannon kit pages' },
   { keyword: 'money for teaching', intent: 'I', vol: 70, kd: 35, type: 'pool', reason: 'KD 35' },
   { keyword: 'movie money', intent: 'I', vol: 30, kd: 44, type: 'pool', reason: 'KD 44' },

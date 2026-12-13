@@ -149,9 +149,9 @@ export const CATEGORIES = [
     name: 'Film & TV Props',
     description: 'Buy film props for Australian productions: cinema and television prop currency engineered for on-camera realism under studio lighting.',
     image: 'film-tv-props.jpg',
-    h1: 'Buy Film Props Australia — Film & TV Prop Currency',
-    seoTitle: 'Buy Film Props Australia | Film & TV Prop Currency',
-    seoDescription: 'Buy film props in Australia: cinema-grade prop currency for movie set cash scenes. Specimen-marked, matte, double-sided, shipped from Melbourne. From $150.'
+    h1: 'Movie Props for Sale in Australia — Film & TV Prop Currency',
+    seoTitle: 'Movie Props for Sale Australia | Buy Film Props',
+    seoDescription: 'Movie props for sale in Australia: buy film props as cinema-grade prop currency for cash scenes. Specimen-marked, matte, double-sided, shipped from Melbourne.'
   },
   {
     slug: 'money-stacks',
@@ -199,7 +199,7 @@ export const CATEGORY_BODY = {
     'Orders start at $150 AUD, ship by Australia Post Express with signature on delivery, and are free to deliver from $500. Pay by bank transfer, PayID or crypto for 10% off.',
   ],
   'film-and-tv-props': [
-    'If you want to buy film props that hold up under studio lighting, start here. These packs are built for art departments: matte, non-reflective paper, double-sided print and consistent bundles that match from take to take, so continuity stays simple.',
+    'Looking for movie props for sale in Australia? If you want to buy film props that hold up under studio lighting, start here. These packs are built for art departments: matte, non-reflective paper, double-sided print and consistent bundles that match from take to take, so continuity stays simple.',
     'Film props for sale here are made and dispatched from our Eltham, Melbourne studio. Orders start at $150 AUD, dispatch usually leaves within 24 business hours of payment, and larger studio runs can be quoted on the wholesale page.',
     'Every pack carries specimen markings in line with the Crimes (Currency) Act 1981, so you can add the order to your production legal file with confidence.',
   ],
@@ -3057,15 +3057,15 @@ export const POSTS = [
   },
   {
     "slug": "movie-props-for-sale-in-australia-cash-props-for-film-and-tv",
-    "title": "Movie Props for Sale in Australia: Cash Props for Film and TV",
-    "seoTitle": "Movie Props for Sale in Australia: Cash Props From $115",
-    "primary": "movie props for sale",
-    "excerpt": "Movie props for sale in Australia for cash scenes: specimen-marked notes, stacks and film packs from $115, with bundle prices and shot-by-shot advice.",
+    "title": "Movie Props in Australia: Cash Props for Film and TV Scenes",
+    "seoTitle": "Movie Props in Australia: Cash Props From $115",
+    "primary": "movie props",
+    "excerpt": "Movie props in Australia for cash scenes: specimen-marked notes, stacks and film packs from $115, with bundle prices and shot-by-shot advice.",
     "category": "Buying Guide",
     "date": "2026-12-05",
     "readTime": "9 min read",
     "image": "movie-props-for-sale-in-australia-cash-props-for-film-and-tv.webp",
-    "imageAlt": "Movie props for sale: Australian prop cash pack for film and television scenes",
+    "imageAlt": "Movie props: Australian prop cash pack for film and television scenes",
     "relatedCategories": [
       "film-and-tv-props",
       "money-stacks"
