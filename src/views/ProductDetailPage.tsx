@@ -4,7 +4,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { ShieldCheck, Percent, ShoppingBag, MessageCircle, ArrowLeft, Check, FileCheck } from 'lucide-react';
-import { PRODUCTS, CATEGORIES, SITE, PRODUCT_FAQS, PRODUCT_SEO } from '../config/site.js';
+import { PRODUCTS, CATEGORIES, SITE, SHOP, PRODUCT_FAQS, PRODUCT_SEO } from '../config/site.js';
 import { ProductPhoto } from '../components/ProductPhoto.js';
 import { Breadcrumb } from '../components/Breadcrumb.js';
 import { FaqSection } from '../components/FaqSection.js';
@@ -210,6 +210,16 @@ export const ProductDetailContent: React.FC<ProductDetailContentProps> = ({ prod
                 )}
               </button>
             </div>
+
+            <p
+              className={`text-xs font-mono-code text-center ${
+                unitPrice * quantity < SHOP.minOrder ? 'text-[#8A6A12] font-bold' : 'text-[#675E57]'
+              }`}
+            >
+              {unitPrice * quantity < SHOP.minOrder
+                ? `Minimum order is $${SHOP.minOrder} AUD: add ${Math.ceil(SHOP.minOrder / unitPrice) - quantity} more or pick a larger bundle.`
+                : `Minimum order $${SHOP.minOrder} AUD. Free delivery from $${SHOP.freeShippingThreshold} AUD. Ships by Express Post with signature.`}
+            </p>
 
             <p className="text-[10px] text-[#675E57] font-mono-code text-center flex items-center justify-center gap-1.5">
               <ShieldCheck className="w-3 h-3 text-[#00b67a]" />
