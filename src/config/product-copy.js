@@ -131,7 +131,7 @@ export const PRODUCT_COPY = {
       h2: 'A money gun that fires play notes, with a prop stack for the photo',
       paras: [
         'The Party Cash Cannon Kit is a money gun for parties, reveals and photo shoots. It fires the party play notes in the kit, which are clearly pretend and printed PLAY MONEY, so they are safe to scatter through a crowd. One stack of specimen-marked PROPPS notes is packed separately as the hero prop for the camera. It is never loaded or fired.',
-        'Planning a bigger night? Read [novelty money for parties and events](/blog/novelty-money-for-parties-and-events-whats-legal-in-australia/) and browse the full [event and party props](/shop/event-and-party-props/) range.',
+        'Planning a bigger night? See how a [money gun works in Australia](/blog/money-gun-australia-how-a-cash-cannon-works-and-party-rules/), read [novelty money for parties and events](/blog/novelty-money-for-parties-and-events-whats-legal-in-australia/) and browse the full [event and party props](/shop/event-and-party-props/) range.',
       ],
     },
     {
