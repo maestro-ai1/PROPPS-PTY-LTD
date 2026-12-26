@@ -104,6 +104,18 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
       ],
     };
   } else if (type === 'product' && data) {
+    // Mirrors the published Refund Policy: 30 days on all items, refund to the original payment method,
+    // return postage for a change of mind paid by the purchaser.
+    const returnPolicy = {
+      '@type': 'MerchantReturnPolicy',
+      applicableCountry: 'AU',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+      merchantReturnDays: 30,
+      returnMethod: 'https://schema.org/ReturnByMail',
+      returnFees: 'https://schema.org/ReturnShippingFees',
+      refundType: 'https://schema.org/FullRefund',
+      merchantReturnLink: `https://${SITE.domain}/refund-policy/`,
+    };
     schema = {
       '@context': 'https://schema.org',
       '@type': 'Product',
@@ -123,6 +135,7 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
             priceCurrency: SITE.currency,
             offerCount: data.bundles.length,
             availability: 'https://schema.org/InStock',
+            hasMerchantReturnPolicy: returnPolicy,
             url: `https://${SITE.domain}/shop/${data.category}/${data.slug}/`,
             seller: { '@type': 'Organization', name: SITE.name },
           }
@@ -131,6 +144,7 @@ export const JsonLd: React.FC<JsonLdProps> = ({ type, data }) => {
             price: data.price,
             priceCurrency: SITE.currency,
             availability: 'https://schema.org/InStock',
+            hasMerchantReturnPolicy: returnPolicy,
             url: `https://${SITE.domain}/shop/${data.category}/${data.slug}/`,
             seller: { '@type': 'Organization', name: SITE.name },
           },
